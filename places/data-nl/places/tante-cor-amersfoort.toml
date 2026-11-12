@@ -1,0 +1,36 @@
+id = "tante-cor-amersfoort"
+name = "Tante Cor"
+kind = "drink"
+category = "bar"
+tags = ["nightlife"]
+municipality = "Amersfoort"
+lat = 52.157077
+lon = 5.390114
+osm = "node/2672777962"
+website = "https://tantecor.nl/"
+
+hours = "Tu 17:00-22:00; We 12:00-22:00; Th 12:00-24:00; Fr,Sa 12:00-01:30; Su 12:00-22:00"
+hours_note = "Hours from the venue's own site on 2026-10-29 (https://tantecor.nl/; saved page cache-nl/raw/tante-cor-amersfoort__1.html): Tu 17:00-22:00; We 12:00-22:00; Th 12:00-24:00; Fr,Sa 12:00-01:30; Su 12:00-22:00. OpenStreetMap had: Mo-We 10:00-22:00; Th 10:00-24:00; Fr-Sa 10:00-01:30; Su 10:00-22:00. The own-site value is used. Monday closed. The page is a table of day names followed by hours, paired in order. Its page of 2025 (the second fetch) had Friday and Saturday until 01:00. Price band is a guess."
+last_entry_min = 0
+daylight_only = false
+weather = "indoor"
+
+visit_min = 30
+visit_typical = 60
+price = "€€"
+booking = "no"
+
+cuisine = ["beer"]
+meals = ["lunch", "dinner", "snack", "drinks"]
+
+description = """A pub in the north of the old centre, open from ten in the morning every day, late on Thursday to Saturday."""
+priority = 3
+
+[provenance]
+sources = ["https://www.openstreetmap.org/node/2672777962", "https://tantecor.nl/"]
+hours_source = "https://tantecor.nl/"
+checked = 2026-10-29
+drafted_by = "agent"
+status = "confirmed"
+estimates = ["visit_min", "visit_typical", "lat", "lon", "price"]
+status_reason = "venue hours 2026-10-29: from tantecor.nl, not compared with OSM"

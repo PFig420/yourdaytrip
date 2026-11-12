@@ -1,0 +1,44 @@
+id = "rapenburg-walk-leiden"
+name = "Rapenburg canal walk"
+kind = "sight"
+category = "neighbourhood"
+tags = ["canals", "walk", "university", "history", "architecture", "free", "outdoor"]
+municipality = "Leiden"
+lat = 52.157236
+lon = 4.485039
+osm = "node/34050729"
+
+hours = "24/7"
+hours_note = "Street route. The main point is the Academisch Historisch Museum on the Rapenburg; the two extra points are the Hortus end and the SieboldHuis end of the canal. The Wikipedia page for the canal could not be fetched. No own site to check on 2026-10-29: an outdoor place with no site of its own. Hours are from OpenStreetMap only."
+last_entry_min = 0
+daylight_only = true
+weather = "outdoor"
+
+visit_min = 20
+visit_typical = 45
+price = "free"
+booking = "no"
+
+description = """A walk along the Rapenburg, the best-known canal of Leiden, past the university's Academy Building, the old Hortus and the Rijksmuseum van Oudheden. Merchant houses and bridges line both banks."""
+priority = 2
+
+[provenance]
+sources = ["https://www.openstreetmap.org/node/34050729", "https://www.rmo.nl/en/", "https://www.hortusleiden.nl/en"]
+hours_source = "https://www.openstreetmap.org/node/34050729"
+checked = 2026-10-29
+drafted_by = "agent"
+status = "confirmed"
+estimates = ["visit_min", "visit_typical", "lat", "lon", "hours"]
+status_reason = "provisional 2026-10-29: hours come from openstreetmap.org, not the venue's own site (no website set); confirmed unchecked until the trust mechanic"
+
+[[points]]
+name = "Hortus end of the Rapenburg"
+lat = 52.155924
+lon = 4.483884
+source = "OpenStreetMap relation/18024327"
+
+[[points]]
+name = "SieboldHuis end of the Rapenburg"
+lat = 52.159653
+lon = 4.484530
+source = "OpenStreetMap node/250693636"

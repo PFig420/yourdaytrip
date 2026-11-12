@@ -1,0 +1,31 @@
+# Dutch places config (NL2-DutchPlaces.md). Same shape as ../config/places.toml.
+# Meal windows (starting point from the brief, 2026-10-29; Dutch lunch is earlier and dinner earlier than in Portugal).
+# An end before the start runs past midnight.
+[meals]
+lunch = "11:30-14:30"
+dinner = "17:30-21:30"
+snack = "14:30-17:30"
+drinks = "16:00-01:00"
+
+[walk]
+cluster_minutes = 10       # same as Aveiro until the MOTIS shortlist can test Dutch centres (NL2 step 5)
+
+[freshness]
+stale_days = 180
+
+[area]
+# Leiden, Utrecht, Amersfoort and the pairings kept (Katwijk beach for Leiden; Leusden for Kamp Amersfoort; Oegstgeest allowed, unused).
+municipalities = ["Leiden", "Utrecht", "Amersfoort", "Katwijk", "Oegstgeest", "Leusden"]
+timezone = "Europe/Amsterdam"
+lat_min = 52.05
+lat_max = 52.25
+lon_min = 4.35
+lon_max = 5.45
+
+[sources]
+# Obligatory venue check (Pedro, 2026-10-29): a record can only be confirmed when hours_source is the venue's own site
+# (the host of `website`, or a subdomain of it), one of these official hosts, or Pedro typed the hours in the review sheet.
+# OpenStreetMap, museum.nl, resellers and Google don't count.
+require_venue_hours = true
+# Municipalities, for markets and public places that have no venue site of their own.
+official_hosts = ["leiden.nl", "utrecht.nl", "amersfoort.nl", "katwijk.nl", "leusden.nl"]

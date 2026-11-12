@@ -1,0 +1,33 @@
+id = "fotodok-utrecht"
+name = "FOTODOK"
+kind = "sight"
+category = "museum"
+tags = ["art", "indoor", "rainy-day"]
+municipality = "Utrecht"
+lat = 52.088144
+lon = 5.122072
+osm = "node/2684078284"
+website = "https://www.fotodok.org"
+
+hours = "Fr-Su 12:00-17:00"
+hours_note = "Hours from the venue's own site (Fri-Sun 12:00-17:00); OpenStreetMap says We-Su 11:30-18:30. Price and Museumkaart not found, so the price band is a guess. Lange Nieuwstraat 7."
+last_entry_min = 0
+daylight_only = false
+weather = "indoor"
+
+visit_min = 30
+visit_typical = 45
+price = "€"
+booking = "no"
+
+description = """A photography centre showing exhibitions of documentary photography and photobooks, on the Lange Nieuwstraat near the Dom."""
+priority = 3
+
+[provenance]
+sources = ["https://www.fotodok.org/"]
+hours_source = "https://www.fotodok.org/"
+checked = 2026-10-29
+drafted_by = "agent"
+status = "confirmed"
+estimates = ["visit_min", "visit_typical", "lat", "lon", "price"]
+status_reason = "venue hours 2026-10-29: from fotodok.org, not compared with OSM"

@@ -1,0 +1,36 @@
+id = "grandcafe-de-stadthouder-leiden"
+name = "Grandcafé De Stadthouder"
+kind = "food"
+category = "cafe"
+tags = []
+municipality = "Leiden"
+lat = 52.158643
+lon = 4.491711
+osm = "node/297030177"
+website = "https://www.stadthouder.nl/"
+
+hours = "Su-Th 10:00-24:00; Fr,Sa 10:00-01:00"
+hours_note = "Not fully confirmed on the venue's own site on 2026-10-29 (https://www.stadthouder.nl/; saved page cache-nl/raw/grandcafe-de-stadthouder-leiden__1.html). The page has no visible hours, only structured data: Tuesday to Thursday from 10:00, closing 01:00 Friday, 01:30 Saturday and Sunday morning. It omits Sunday and Monday daytime, which looks incomplete, so the OpenStreetMap hours stay. OpenStreetMap hours: Su-Th 10:00-24:00; Fr,Sa 10:00-01:00. Price band is a guess."
+last_entry_min = 0
+daylight_only = false
+weather = "indoor"
+
+visit_min = 45
+visit_typical = 75
+price = "€€"
+booking = "no"
+
+cuisine = ["cafe"]
+meals = ["lunch", "dinner", "snack", "drinks"]
+
+description = """A large cafe in the centre, open from the morning to midnight or later, serving coffee, lunch and drinks."""
+priority = 3
+
+[provenance]
+sources = ["https://www.openstreetmap.org/node/297030177", "https://www.stadthouder.nl/"]
+hours_source = "https://www.openstreetmap.org/node/297030177"
+checked = 2026-10-29
+drafted_by = "agent"
+status = "confirmed"
+estimates = ["visit_min", "visit_typical", "lat", "lon", "hours", "price"]
+status_reason = "provisional 2026-10-29: hours come from openstreetmap.org, not the venue's own site (stadthouder.nl); confirmed unchecked until the trust mechanic"

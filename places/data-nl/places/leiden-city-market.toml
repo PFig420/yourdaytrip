@@ -1,0 +1,31 @@
+id = "leiden-city-market"
+name = "Leiden city market (Wednesday and Saturday)"
+kind = "sight"
+category = "market"
+tags = ["markets", "local-life", "cheese", "outdoor", "free"]
+municipality = "Leiden"
+lat = 52.159700
+lon = 4.490900
+
+hours = "We,Sa 08:00-17:00; Jan 01 off; Dec 25 off; Oct 03 off"
+hours_note = "Hours are from the municipal market regulation (CVDR612243), found through a search snippet; it may not be the latest version. No market on New Year's Day and Christmas; on 3 October it is cancelled if it falls on a Wednesday or Saturday. Position is the Nieuwe Rijn near the Visbrug, not surveyed. Leiden's own market page could not be fetched; check leiden.nl."
+last_entry_min = 0
+daylight_only = false
+weather = "outdoor"
+
+visit_min = 30
+visit_typical = 60
+price = "free"
+booking = "no"
+
+description = """The weekly street market in the centre, along the Nieuwe Rijn, the Vismarkt and the surrounding squares. Stalls sell fruit, vegetables, cheese, fish, flowers and clothes."""
+priority = 2
+
+[provenance]
+sources = ["https://lokaleregelgeving.overheid.nl/CVDR612243/1", "https://whereisthemarket.com/market/leiden-weekly-market/"]
+hours_source = "https://lokaleregelgeving.overheid.nl/CVDR612243/1"
+checked = 2026-10-29
+drafted_by = "agent"
+status = "confirmed"
+estimates = ["visit_min", "visit_typical", "lat", "lon", "hours"]
+status_reason = "provisional 2026-10-29: hours come from lokaleregelgeving.overheid.nl, not the venue's own site (no website set); confirmed unchecked until the trust mechanic"

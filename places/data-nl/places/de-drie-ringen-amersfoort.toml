@@ -1,0 +1,36 @@
+id = "de-drie-ringen-amersfoort"
+name = "De Drie Ringen"
+kind = "drink"
+category = "bar"
+tags = ["nightlife"]
+municipality = "Amersfoort"
+lat = 52.158494
+lon = 5.385605
+osm = "node/842283540"
+website = "https://www.dedrieringen.nl"
+
+hours = "We-Sa 12:00-20:00; Su 12:00-19:00"
+hours_note = "Hours from the venue's own site on 2026-10-29 (https://www.dedrieringen.nl/; saved page cache-nl/raw/de-drie-ringen-amersfoort__1.html): We-Sa 12:00-20:00; Su 12:00-19:00. OpenStreetMap had: Tu-We 14:00-19:00; Th 15:00-21:00; Fr-Su 13:00-19:30. The own-site value is used. Monday and Tuesday are listed as closed. The page is a table of day names followed by hours; they were paired in order. Price band is a guess."
+last_entry_min = 0
+daylight_only = false
+weather = "indoor"
+
+visit_min = 30
+visit_typical = 60
+price = "€€"
+booking = "no"
+
+cuisine = ["beer"]
+meals = ["lunch", "dinner", "snack", "drinks"]
+
+description = """A pub close to the Koppelpoort, open in the afternoon and early evening from Tuesday to Sunday."""
+priority = 3
+
+[provenance]
+sources = ["https://www.openstreetmap.org/node/842283540", "https://www.dedrieringen.nl", "https://www.dedrieringen.nl/"]
+hours_source = "https://www.dedrieringen.nl/"
+checked = 2026-10-29
+drafted_by = "agent"
+status = "confirmed"
+estimates = ["visit_min", "visit_typical", "lat", "lon", "price"]
+status_reason = "venue hours 2026-10-29: from dedrieringen.nl, not compared with OSM"

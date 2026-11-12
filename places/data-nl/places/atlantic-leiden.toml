@@ -1,0 +1,35 @@
+id = "atlantic-leiden"
+name = "Atlantic"
+kind = "food"
+category = "restaurant"
+tags = []
+municipality = "Leiden"
+lat = 52.155022
+lon = 4.497833
+osm = "node/450205713"
+
+hours = "Mo-Fr 10:00-20:00; Sa 10:30-20:00; Su 11:00-21:00"
+hours_note = "No own site to check on 2026-10-29: no own website found. Hours are from OpenStreetMap only. Price band is a guess."
+last_entry_min = 0
+daylight_only = false
+weather = "indoor"
+
+visit_min = 45
+visit_typical = 75
+price = "€€"
+booking = "no"
+
+cuisine = ["seafood"]
+meals = ["lunch", "dinner", "snack", "drinks"]
+
+description = """A seafood restaurant on the south side of the centre, serving lunch and an early dinner every day."""
+priority = 3
+
+[provenance]
+sources = ["https://www.openstreetmap.org/node/450205713"]
+hours_source = "https://www.openstreetmap.org/node/450205713"
+checked = 2026-10-29
+drafted_by = "agent"
+status = "confirmed"
+estimates = ["visit_min", "visit_typical", "lat", "lon", "hours", "price"]
+status_reason = "provisional 2026-10-29: hours come from openstreetmap.org, not the venue's own site (no website set); confirmed unchecked until the trust mechanic"

@@ -1,0 +1,33 @@
+id = "rietveld-schroderhuis-utrecht"
+name = "Rietveld Schröderhuis"
+kind = "sight"
+category = "architecture"
+tags = ["architecture", "design", "history", "indoor"]
+municipality = "Utrecht"
+lat = 52.085332
+lon = 5.147576
+osm = "way/191005050"
+website = "https://www.rietveldschroderhuis.nl"
+
+hours = "Tu-Su 11:00-16:00; May-Aug Fr 11:00-21:00"
+hours_note = "Reservation is required. The page gives no ticket price, tour times or Museumkaart status (tickets, times and prices are on another page that was not read), so price and visit length are guesses. Prins Hendriklaan 50, 3583 EP Utrecht, east of the centre. Hours: Tuesday to Sunday 11:00-16:00, and every Friday until 21:00 from May to August."
+last_entry_min = 0
+daylight_only = false
+weather = "indoor"
+
+visit_min = 60
+visit_typical = 75
+price = "€€"
+booking = "required"
+
+description = """A house of 1924 by Gerrit Rietveld, a landmark of the De Stijl movement, kept as a museum. It can be visited only with a reservation, on a guided visit."""
+priority = 2
+
+[provenance]
+sources = ["https://www.rietveldschroderhuis.nl/en/", "https://www.openstreetmap.org/way/191005050"]
+hours_source = "https://www.rietveldschroderhuis.nl/en/"
+checked = 2026-10-29
+drafted_by = "agent"
+status = "confirmed"
+estimates = ["visit_min", "visit_typical", "lat", "lon", "price"]
+status_reason = "venue hours 2026-10-29: from rietveldschroderhuis.nl, not compared with OSM"

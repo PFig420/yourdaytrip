@@ -1,0 +1,37 @@
+id = "hemels-amersfoort"
+name = "Hemels"
+kind = "food"
+category = "cafe"
+tags = []
+municipality = "Amersfoort"
+lat = 52.155556
+lon = 5.389846
+osm = "node/460432295"
+website = "https://grandcafehemels.nl/"
+
+hours = "Tu-Fr,Su 10:00-18:00; Sa 10:00-19:00"
+hours_note = "Hours checked on the venue's own site on 2026-10-29 (https://grandcafehemels.nl/; saved page cache-nl/raw/hemels-amersfoort__1.html); they match OpenStreetMap. Open Tuesday to Sunday from 10:00, closing 18:00 (Saturday 19:00). Price band is a guess."
+last_entry_min = 0
+daylight_only = false
+weather = "indoor"
+
+visit_min = 45
+visit_typical = 75
+price = "€€"
+booking = "no"
+
+cuisine = ["cafe", "vegetarian-friendly", "vegan-friendly"]
+meals = ["lunch", "dinner", "snack", "drinks"]
+diet = ["vegetarian", "vegan"]
+
+description = """A grand cafe near the Onze Lieve Vrouwetoren, open from the morning to the early evening and closed on Mondays. The map entry lists vegetarian and vegan options."""
+priority = 2
+
+[provenance]
+sources = ["https://www.openstreetmap.org/node/460432295", "https://grandcafehemels.nl/"]
+hours_source = "https://grandcafehemels.nl/"
+checked = 2026-10-29
+drafted_by = "agent"
+status = "confirmed"
+estimates = ["visit_min", "visit_typical", "lat", "lon", "price"]
+status_reason = "auto 2026-10-29: hours on grandcafehemels.nl match OpenStreetMap node/460432295 for the next 366 days"

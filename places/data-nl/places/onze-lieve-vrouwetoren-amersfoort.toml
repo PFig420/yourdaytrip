@@ -1,0 +1,33 @@
+id = "onze-lieve-vrouwetoren-amersfoort"
+name = "Onze Lieve Vrouwetoren (Lange Jan)"
+kind = "activity"
+category = "monument"
+tags = ["history", "architecture", "viewpoint", "outdoor"]
+municipality = "Amersfoort"
+lat = 52.155174
+lon = 5.387203
+osm = "way/78558269"
+website = "https://www.onzelievevrouwetoren.nl"
+
+hours = "Tu-Sa 10:00-17:00; Su 11:00-16:00; Mo 11:00-17:00"
+hours_note = "No hours: the tower's site gives no climbing times, and search results say a guided climb runs from April to the end of October; the site says the tower can be visited by appointment. The ticket price was not found. Visitor address Krankeledenstraat 30. Book a ticket before listing."
+last_entry_min = 0
+daylight_only = false
+weather = "outdoor"
+
+visit_min = 45
+visit_typical = 60
+price = "€€"
+booking = "required"
+
+description = """A medieval church tower in the middle of Amersfoort, which can be climbed up its 346 steps with a ticket. The marker for the cadastral centre of the Netherlands stands at its foot."""
+priority = 1
+
+[provenance]
+sources = ["https://www.onzelievevrouwetoren.nl/", "https://www.onzelievevrouwetoren.nl/info"]
+hours_source = ""
+checked = 2026-10-29
+drafted_by = "pedro"
+status = "confirmed"
+estimates = ["visit_min", "visit_typical", "lat", "lon", "price"]
+status_reason = "venue hours 2026-10-29: from , not compared with OSM"

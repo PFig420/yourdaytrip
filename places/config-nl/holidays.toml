@@ -1,0 +1,14 @@
+# Dutch public holidays (NL2-DutchPlaces.md). `country = "nl"` selects the national set computed in places/holidays.py:
+# 1 Jan, Easter Sunday and Monday, King's Day (27 Apr; 26 Apr when the 27th is a Sunday), Ascension, Whit Sunday and
+# Monday, 25 and 26 Dec. Liberation Day (5 May) is left out: a day off only every fifth year.
+country = "nl"
+
+# Municipal days. Leiden's 3 October (Leidens Ontzet) is a local festival, not a day venues close; kept empty on
+# purpose, with no source that says the museums close. Never guess a date.
+[municipal]
+"Leiden" = []
+"Utrecht" = []
+"Amersfoort" = []
+"Katwijk" = []
+"Oegstgeest" = []
+"Leusden" = []

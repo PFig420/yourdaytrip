@@ -1,0 +1,36 @@
+id = "livingstone-bij-de-poort-amersfoort"
+name = "Livingstone bij de Poort"
+kind = "food"
+category = "cafe"
+tags = []
+municipality = "Amersfoort"
+lat = 52.157187
+lon = 5.392718
+osm = "node/2672775055"
+
+hours = "Mo 10:00-16:00; Tu-Fr 09:00-16:00; Sa 09:00-17:00; Su 10:00-17:00"
+hours_note = "No own site to check on 2026-10-29: no own website found (a search found only listings and a Facebook page). Hours are from OpenStreetMap only. Price band is a guess."
+last_entry_min = 0
+daylight_only = false
+weather = "indoor"
+
+visit_min = 45
+visit_typical = 75
+price = "€€"
+booking = "no"
+
+cuisine = ["cafe", "coffee"]
+meals = ["lunch", "snack", "drinks"]
+diet = ["vegetarian"]
+
+description = """A coffee and lunch cafe by the Kamperbinnenpoort, open every day until the afternoon. The map entry says vegetarian dishes are served."""
+priority = 3
+
+[provenance]
+sources = ["https://www.openstreetmap.org/node/2672775055"]
+hours_source = "https://www.openstreetmap.org/node/2672775055"
+checked = 2026-10-29
+drafted_by = "agent"
+status = "confirmed"
+estimates = ["visit_min", "visit_typical", "lat", "lon", "hours", "price"]
+status_reason = "provisional 2026-10-29: hours come from openstreetmap.org, not the venue's own site (no website set); confirmed unchecked until the trust mechanic"

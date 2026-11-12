@@ -1,0 +1,37 @@
+id = "buuf-in-de-serre-amersfoort"
+name = "BUUF in de Serre"
+kind = "food"
+category = "cafe"
+tags = []
+municipality = "Amersfoort"
+lat = 52.153496
+lon = 5.390243
+osm = "node/12542095180"
+website = "https://www.buufindeserre.nl/"
+
+hours = "Mo-Su 10:00-18:00"
+hours_note = "Hours checked on the venue's own site on 2026-10-29 (https://www.buufindeserre.nl/; saved page cache-nl/raw/buuf-in-de-serre-amersfoort__1.html); they match OpenStreetMap. Price band is a guess."
+last_entry_min = 0
+daylight_only = false
+weather = "indoor"
+
+visit_min = 45
+visit_typical = 75
+price = "€€"
+booking = "no"
+
+cuisine = ["cafe", "vegetarian-friendly", "vegan-friendly"]
+meals = ["lunch", "snack", "drinks"]
+diet = ["vegetarian", "vegan"]
+
+description = """A cafe in a greenhouse at the south edge of the centre, open every day until early evening. The map entry lists vegetarian and vegan food."""
+priority = 3
+
+[provenance]
+sources = ["https://www.openstreetmap.org/node/12542095180", "https://www.buufindeserre.nl/"]
+hours_source = "https://www.buufindeserre.nl/"
+checked = 2026-10-29
+drafted_by = "agent"
+status = "confirmed"
+estimates = ["visit_min", "visit_typical", "lat", "lon", "price"]
+status_reason = "auto 2026-10-29: hours on buufindeserre.nl match OpenStreetMap node/12542095180 for the next 366 days"

@@ -1,0 +1,36 @@
+id = "loetje-leiden"
+name = "Loetje Leiden"
+kind = "food"
+category = "restaurant"
+tags = []
+municipality = "Leiden"
+lat = 52.157488
+lon = 4.495625
+osm = "node/2907559937"
+website = "https://www.loetje.nl/locaties/leiden/"
+
+hours = "Mo off; Tu-Th 16:00-21:30; Fr,Sa 11:30-22:00; Su 11:30-21:30"
+hours_note = "Hours from the venue's own site on 2026-10-29 (https://www.loetje.nl/locaties/leiden/; saved page cache-nl/raw/loetje-leiden__1.html): Mo off; Tu-Th 16:00-21:30; Fr,Sa 11:30-22:00; Su 11:30-21:30. OpenStreetMap had: Mo off; Tu 16:00-21:30; We-Th,Su 11:30-21:30; Fr-Sa 11:30-22:00. The own-site value is used. Christmas Day, Boxing Day, New Year's Eve and New Year's Day have their own hours on the page. Price band is a guess."
+last_entry_min = 0
+daylight_only = false
+weather = "indoor"
+
+visit_min = 45
+visit_typical = 75
+price = "€€"
+booking = "no"
+
+cuisine = ["dutch"]
+meals = ["lunch", "dinner", "snack", "drinks"]
+
+description = """A steak restaurant of a Dutch chain, open for lunch and dinner from Wednesday to Sunday and for dinner on Tuesday, closed Mondays."""
+priority = 3
+
+[provenance]
+sources = ["https://www.openstreetmap.org/node/2907559937", "https://www.loetje.nl/locaties/leiden/"]
+hours_source = "https://www.loetje.nl/locaties/leiden/"
+checked = 2026-10-29
+drafted_by = "agent"
+status = "confirmed"
+estimates = ["visit_min", "visit_typical", "lat", "lon", "price"]
+status_reason = "venue hours 2026-10-29: from loetje.nl, not compared with OSM"

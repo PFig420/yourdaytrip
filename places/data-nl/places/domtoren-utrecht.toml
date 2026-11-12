@@ -1,0 +1,34 @@
+id = "domtoren-utrecht"
+name = "Domtoren"
+kind = "activity"
+category = "monument"
+tags = ["history", "architecture", "viewpoint", "outdoor"]
+municipality = "Utrecht"
+lat = 52.090653
+lon = 5.121309
+osm = "way/262779230"
+website = "https://domtoren.nl"
+
+hours = "Mo-Su 10:00-17:00"
+hours_note = "Timed guided climbs only; the departure times were not found (domtoren.nl blocks automated readers). Hours are from OpenStreetMap and a third-party listing; ticket price 13.50 is from Fijnuit (other listings say about 14.50). Duration about 90 minutes (visitor reports). Book ahead, especially in summer and at weekends. Climbs may stop in strong wind or on public holidays; unverified. Venue's own site could not be read on 2026-10-29: the site answers with a JavaScript bot check instead of the page; not worked around. Hours are from OpenStreetMap only."
+last_entry_min = 0
+daylight_only = false
+weather = "outdoor"
+
+visit_min = 75
+visit_typical = 90
+price = "€€€"
+ticket_eur = 13.5
+booking = "required"
+
+description = """The tallest church tower in the Netherlands, climbed only on a guided tour with a limited number of people. The top gives a view over the old centre and the surrounding country."""
+priority = 1
+
+[provenance]
+sources = ["https://www.fijnuit.nl/1768/domtoren-utrecht", "https://www.openstreetmap.org/way/262779230", "https://domtoren.nl"]
+hours_source = "https://www.openstreetmap.org/way/262779230"
+checked = 2026-10-29
+drafted_by = "agent"
+status = "confirmed"
+estimates = ["visit_min", "visit_typical", "lat", "lon", "hours", "ticket_eur", "price"]
+status_reason = "provisional 2026-10-29: hours come from openstreetmap.org, not the venue's own site (domtoren.nl); confirmed unchecked until the trust mechanic"

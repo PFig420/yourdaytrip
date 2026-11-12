@@ -1,0 +1,32 @@
+id = "sint-joriskerk-amersfoort"
+name = "Sint-Joriskerk"
+kind = "sight"
+category = "church"
+tags = ["religious", "history", "architecture", "indoor"]
+municipality = "Amersfoort"
+lat = 52.156676
+lon = 5.390419
+osm = "way/57977234"
+website = "https://sintjoriskerk-amersfoort.nl/"
+
+hours = ""
+hours_note = "No regular hours: visiting is on selected Saturdays only, listed on joriskerkamersfoort.nl/bezoek/openingsdagen/ (not read). Admission not stated. Hof 1."
+last_entry_min = 0
+daylight_only = false
+weather = "indoor"
+
+visit_min = 15
+visit_typical = 30
+price = "free"
+booking = "no"
+
+description = """A church on the Hof in the centre, used for services every Sunday. It is open to visitors only on selected Saturdays in autumn, winter and spring."""
+priority = 3
+
+[provenance]
+sources = ["https://sintjoriskerk-amersfoort.nl/", "https://joriskerkamersfoort.nl/"]
+hours_source = ""
+checked = 2026-10-29
+drafted_by = "agent"
+status = "draft"
+estimates = ["visit_min", "visit_typical", "lat", "lon", "price"]

@@ -1,0 +1,30 @@
+# TEST FIXTURE (NL1-RegionsAndMotis.md 4): invented for the end-to-end test; not a real record.
+id = "fx-dinner"
+name = "Fixture dinner place"
+kind = "food"
+category = "restaurant"
+tags = []
+municipality = "Leiden"
+lat = 52.1570
+lon = 4.4930
+hours = "Mo-Su 12:00-22:00"
+hours_note = ""
+last_entry_min = 0
+daylight_only = false
+weather = "indoor"
+visit_min = 60
+visit_typical = 90
+price = "€€"
+booking = "no"
+cuisine = ["dutch"]
+meals = ["lunch","dinner"]
+description = """Fixture place for tests."""
+priority = 2
+
+[provenance]
+sources = ["fixture"]
+hours_source = "fixture"
+checked = 2026-10-29
+drafted_by = "fixture"
+status = "confirmed"
+estimates = []

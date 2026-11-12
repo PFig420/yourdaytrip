@@ -1,0 +1,31 @@
+id = "vredenburg-market-utrecht"
+name = "Vredenburg market (Wed, Fri, Sat)"
+kind = "sight"
+category = "market"
+tags = ["markets", "local-life", "cheese", "outdoor", "free"]
+municipality = "Utrecht"
+lat = 52.091970
+lon = 5.115143
+
+hours = "We,Fr 09:00-17:00; Sa 08:00-17:00"
+hours_note = "Hours from the municipal market plan (2024) and the municipality's market page via a search summary; the municipal page itself was not read. A third-party guide gives 10:00-17:00 on Wednesday and Friday and looks outdated. Position is the Vredenburg street from Nominatim (way/7057190), not the market's own centre. Holiday cancellations not checked."
+last_entry_min = 0
+daylight_only = false
+weather = "outdoor"
+
+visit_min = 30
+visit_typical = 60
+price = "free"
+booking = "no"
+
+description = """The main street market of Utrecht, on the Vredenburg square west of the Oudegracht, three days a week. The Friday market includes a farmers' market, and Saturday has a fabric market on the Breedstraat until 13:00."""
+priority = 2
+
+[provenance]
+sources = ["https://www.utrecht.nl/wonen-en-leven/vrije-tijd/markten/", "https://zoek.officielebekendmakingen.nl/gmb-2024-484501.pdf"]
+hours_source = "https://www.utrecht.nl/wonen-en-leven/vrije-tijd/markten/"
+checked = 2026-10-29
+drafted_by = "agent"
+status = "confirmed"
+estimates = ["visit_min", "visit_typical", "lat", "lon"]
+status_reason = "venue hours 2026-10-29: from utrecht.nl, not compared with OSM"

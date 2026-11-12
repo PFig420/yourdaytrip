@@ -1,0 +1,36 @@
+id = "restaurant-lorenza-amersfoort"
+name = "Restaurant Lorenza"
+kind = "food"
+category = "restaurant"
+tags = []
+municipality = "Amersfoort"
+lat = 52.155162
+lon = 5.388191
+osm = "node/2672769054"
+website = "http://www.lorenzaamersfoort.nl"
+
+hours = "Mo-Su 12:00-23:00"
+hours_note = "Venue's own site could not be read on 2026-10-29: the listed domain does not resolve (www.lorenzaamersfoort.nl), nor did two variants. Hours are from OpenStreetMap only. Price band is a guess."
+last_entry_min = 0
+daylight_only = false
+weather = "indoor"
+
+visit_min = 45
+visit_typical = 75
+price = "€€"
+booking = "no"
+
+cuisine = ["international"]
+meals = ["lunch", "dinner", "snack", "drinks"]
+
+description = """An Italian restaurant serving pizza near the Onze Lieve Vrouwetoren, open from noon to late evening every day."""
+priority = 3
+
+[provenance]
+sources = ["https://www.openstreetmap.org/node/2672769054", "http://www.lorenzaamersfoort.nl"]
+hours_source = "https://www.openstreetmap.org/node/2672769054"
+checked = 2026-10-29
+drafted_by = "agent"
+status = "confirmed"
+estimates = ["visit_min", "visit_typical", "lat", "lon", "hours", "price"]
+status_reason = "provisional 2026-10-29: hours come from openstreetmap.org, not the venue's own site (lorenzaamersfoort.nl); confirmed unchecked until the trust mechanic"

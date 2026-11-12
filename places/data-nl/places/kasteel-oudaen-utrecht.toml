@@ -1,0 +1,36 @@
+id = "kasteel-oudaen-utrecht"
+name = "Kasteel Oudaen"
+kind = "food"
+category = "restaurant"
+tags = []
+municipality = "Utrecht"
+lat = 52.092749
+lon = 5.116644
+osm = "node/415887735"
+website = "https://www.oudaen.nl/"
+
+hours = "Su-Mo 11:00-22:30; Tu-We 10:00-22:30; Th-Sa 10:00-01:00"
+hours_note = "Not fully confirmed on the venue's own site on 2026-10-29 (https://www.oudaen.nl/contact/; saved page cache-nl/raw/kasteel-oudaen-utrecht__2.html). The page gives only opening times, which agree (Sunday and Monday from 11:00, Tuesday to Saturday from 10:00); it gives no closing time for the restaurant. The OpenStreetMap closing times stay. OpenStreetMap hours: Su-Mo 11:00-22:30; Tu-We 10:00-22:30; Th-Sa 10:00-01:00. Price band is a guess."
+last_entry_min = 0
+daylight_only = false
+weather = "indoor"
+
+visit_min = 45
+visit_typical = 75
+price = "€€"
+booking = "no"
+
+cuisine = []
+meals = ["lunch", "dinner", "snack", "drinks"]
+
+description = """A restaurant in a medieval building on the Oudegracht, open all day. It is open late from Thursday to Saturday."""
+priority = 3
+
+[provenance]
+sources = ["https://www.openstreetmap.org/node/415887735", "https://www.oudaen.nl/"]
+hours_source = "https://www.openstreetmap.org/node/415887735"
+checked = 2026-10-29
+drafted_by = "agent"
+status = "confirmed"
+estimates = ["visit_min", "visit_typical", "lat", "lon", "hours", "price"]
+status_reason = "provisional 2026-10-29: hours come from openstreetmap.org, not the venue's own site (oudaen.nl); confirmed unchecked until the trust mechanic"

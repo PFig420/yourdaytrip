@@ -1,0 +1,36 @@
+id = "van-goyen-jeneverhuis-leiden"
+name = "Van Goyen Jeneverhuis"
+kind = "drink"
+category = "bar"
+tags = []
+municipality = "Leiden"
+lat = 52.159512
+lon = 4.486656
+osm = "node/2774034745"
+website = "https://jeneverhuis.nl/"
+
+hours = "Mo 19:00-01:00; Tu-Th 17:00-01:00; Fr,Sa 16:00-02:00; Su 16:00-24:00"
+hours_note = "Hours from the venue's own site on 2026-10-29 (https://www.jeneverhuis.nl/; saved page cache-nl/raw/van-goyen-jeneverhuis-leiden__1.html): Mo 19:00-01:00; Tu-Th 17:00-01:00; Fr,Sa 16:00-02:00; Su 16:00-24:00. OpenStreetMap had: Mo-Th 17:00-01:00; Fr 17:00-02:00; Sa 15:00-02:00; Su 17:00-24:00. The own-site value is used. Price band is a guess."
+last_entry_min = 0
+daylight_only = false
+weather = "indoor"
+
+visit_min = 30
+visit_typical = 60
+price = "€€"
+booking = "no"
+
+cuisine = ["dutch"]
+meals = ["dinner", "snack", "drinks"]
+
+description = """A bar devoted to jenever, the Dutch juniper spirit, open in the evening and from the afternoon on Saturdays."""
+priority = 3
+
+[provenance]
+sources = ["https://www.openstreetmap.org/node/2774034745", "https://jeneverhuis.nl/", "https://www.jeneverhuis.nl/"]
+hours_source = "https://www.jeneverhuis.nl/"
+checked = 2026-10-29
+drafted_by = "agent"
+status = "confirmed"
+estimates = ["visit_min", "visit_typical", "lat", "lon", "price"]
+status_reason = "venue hours 2026-10-29: from jeneverhuis.nl, not compared with OSM"

@@ -1,0 +1,29 @@
+# TEST FIXTURE (NL1-RegionsAndMotis.md 4): invented for the end-to-end test; not a real record.
+id = "fx-hortus"
+name = "Fixture Hortus"
+kind = "sight"
+category = "nature"
+tags = ["botanical","garden"]
+municipality = "Leiden"
+lat = 52.1558
+lon = 4.4872
+hours = "Mo-Su 10:00-17:00"
+hours_note = ""
+last_entry_min = 0
+daylight_only = false
+weather = "outdoor"
+visit_min = 40
+visit_typical = 60
+price = "€€"
+booking = "no"
+
+description = """Fixture place for tests."""
+priority = 2
+
+[provenance]
+sources = ["fixture"]
+hours_source = "fixture"
+checked = 2026-10-29
+drafted_by = "fixture"
+status = "confirmed"
+estimates = []

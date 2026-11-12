@@ -1,0 +1,35 @@
+id = "rijksmuseum-van-oudheden-leiden"
+name = "Rijksmuseum van Oudheden"
+kind = "sight"
+category = "museum"
+tags = ["history", "art", "indoor", "rainy-day", "family"]
+municipality = "Leiden"
+lat = 52.158440
+lon = 4.485624
+osm = "node/3073226253"
+website = "https://www.rmo.nl"
+
+hours = "Mo-Su 10:00-17:00; Th 10:00-17:00,19:00-22:00; Jan 01 off; Apr 27 off; Oct 03 off; Dec 25 off"
+hours_note = "Thursday evening opening 19:00-22:00 does not run on 24 and 31 December 2026. Last entry not published."
+last_entry_min = 0
+daylight_only = false
+weather = "indoor"
+
+visit_min = 90
+visit_typical = 150
+price = "€€"
+ticket_eur = 14.0
+booking = "no"
+museumkaart = true
+
+description = """The national archaeology museum, with collections from ancient Egypt, Greece and Rome, the Near East and the Netherlands before the Middle Ages. It stands on the Rapenburg canal in the old centre."""
+priority = 1
+
+[provenance]
+sources = ["https://www.rmo.nl/en/", "https://www.rmo.nl/en/visit/opening-hours-and-admission/"]
+hours_source = "https://www.rmo.nl/en/"
+checked = 2026-10-29
+drafted_by = "agent"
+status = "confirmed"
+estimates = ["visit_min", "visit_typical", "lat", "lon"]
+status_reason = "venue hours 2026-10-29: from rmo.nl, not compared with OSM"

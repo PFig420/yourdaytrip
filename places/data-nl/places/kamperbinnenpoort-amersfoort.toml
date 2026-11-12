@@ -1,0 +1,32 @@
+id = "kamperbinnenpoort-amersfoort"
+name = "Kamperbinnenpoort"
+kind = "sight"
+category = "monument"
+tags = ["history", "architecture", "free", "outdoor", "walk"]
+municipality = "Amersfoort"
+lat = 52.157156
+lon = 5.392934
+osm = "way/261680008"
+
+hours = "We-Sa 11:00-17:00"
+hours_note = "Seen from the outside. No own site to check on 2026-10-29: an outdoor place with no site of its own. Hours are from OpenStreetMap only."
+last_entry_min = 0
+daylight_only = true
+weather = "outdoor"
+
+visit_min = 10
+visit_typical = 15
+price = "free"
+booking = "no"
+
+description = """A city gate from the later thirteenth century, among the few pieces left of the oldest town wall. It stands on the north side of the old centre, built onto the Muurhuizen houses."""
+priority = 2
+
+[provenance]
+sources = ["https://nl.wikipedia.org/wiki/Kamperbinnenpoort"]
+hours_source = "https://www.openstreetmap.org/way/261680008"
+checked = 2026-10-29
+drafted_by = "pedro"
+status = "confirmed"
+estimates = ["visit_min", "visit_typical", "hours"]
+status_reason = "venue hours 2026-10-29: from openstreetmap.org, not compared with OSM"

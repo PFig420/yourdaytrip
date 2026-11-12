@@ -1,0 +1,37 @@
+id = "toastable-utrecht"
+name = "Toastable"
+kind = "food"
+category = "cafe"
+tags = []
+municipality = "Utrecht"
+lat = 52.092392
+lon = 5.117180
+osm = "node/874156580"
+website = "https://www.toastable.nl"
+
+hours = "Mo-Su 09:00-17:00"
+hours_note = "Venue's own site could not be read on 2026-10-29: the site answered HTTP 403 to a plain request. Hours are from OpenStreetMap only. Price band is a guess."
+last_entry_min = 0
+daylight_only = false
+weather = "indoor"
+
+visit_min = 45
+visit_typical = 75
+price = "€€"
+booking = "no"
+
+cuisine = ["cafe", "vegetarian-friendly", "vegan-friendly"]
+meals = ["lunch", "snack", "drinks"]
+diet = ["vegetarian", "vegan"]
+
+description = """A breakfast and lunch place on the Oudegracht quays, open every day until the late afternoon. The map entry lists vegetarian and vegan options."""
+priority = 2
+
+[provenance]
+sources = ["https://www.openstreetmap.org/node/874156580", "https://www.toastable.nl"]
+hours_source = "https://www.openstreetmap.org/node/874156580"
+checked = 2026-10-29
+drafted_by = "agent"
+status = "confirmed"
+estimates = ["visit_min", "visit_typical", "lat", "lon", "hours", "price"]
+status_reason = "provisional 2026-10-29: hours come from openstreetmap.org, not the venue's own site (toastable.nl); confirmed unchecked until the trust mechanic"

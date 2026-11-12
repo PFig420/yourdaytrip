@@ -1,0 +1,36 @@
+id = "de-drie-dorstige-herten-utrecht"
+name = "De Drie Dorstige Herten"
+kind = "drink"
+category = "bar"
+tags = ["nightlife"]
+municipality = "Utrecht"
+lat = 52.087299
+lon = 5.123434
+osm = "node/27467409"
+website = "https://www.dedriedorstigeherten.nl"
+
+hours = "We 15:00-22:00; Th-Sa 15:00-23:00; Su 14:00-19:00"
+hours_note = "Hours checked on the venue's own site on 2026-10-29 (https://dedriedorstigeherten.nl/; saved page cache-nl/raw/de-drie-dorstige-herten-utrecht__1.html); they match OpenStreetMap. Price band is a guess."
+last_entry_min = 0
+daylight_only = false
+weather = "indoor"
+
+visit_min = 30
+visit_typical = 60
+price = "€€"
+booking = "no"
+
+cuisine = ["brown-cafe", "beer"]
+meals = ["dinner", "snack", "drinks"]
+
+description = """A pub south of the Dom, open on Wednesday to Sunday afternoons and evenings and closed on Monday and Tuesday."""
+priority = 3
+
+[provenance]
+sources = ["https://www.openstreetmap.org/node/27467409", "https://www.dedriedorstigeherten.nl", "https://dedriedorstigeherten.nl/"]
+hours_source = "https://dedriedorstigeherten.nl/"
+checked = 2026-10-29
+drafted_by = "agent"
+status = "confirmed"
+estimates = ["visit_min", "visit_typical", "lat", "lon", "price"]
+status_reason = "auto 2026-10-29: hours on dedriedorstigeherten.nl match OpenStreetMap node/27467409 for the next 366 days"

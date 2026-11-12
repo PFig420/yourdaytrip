@@ -1,0 +1,34 @@
+id = "centraal-museum-utrecht"
+name = "Centraal Museum"
+kind = "sight"
+category = "museum"
+tags = ["art", "history", "design", "indoor", "rainy-day"]
+municipality = "Utrecht"
+lat = 52.083275
+lon = 5.125757
+osm = "relation/6636453"
+website = "https://www.centraalmuseum.nl"
+
+hours = "Tu-Su 11:00-17:00"
+hours_note = "Ticket prices were not on the pages read (they link to tickets.centraalmuseum.nl), so the band is a guess. The shop and cafe can be visited without a ticket. The site banner mentioned a temporary closure ('Open again on Friday at 11am'); check the day. Closing days at holidays not found."
+last_entry_min = 0
+daylight_only = false
+weather = "indoor"
+
+visit_min = 75
+visit_typical = 105
+price = "€€€"
+booking = "no"
+museumkaart = true
+
+description = """The city museum of Utrecht, with art and design from the Middle Ages to now and the work of Dick Bruna, the creator of Miffy. It stands south of the Dom, near the Nijntje museum."""
+priority = 1
+
+[provenance]
+sources = ["https://www.centraalmuseum.nl/en/plan-your-visit", "https://www.museum.nl/en/centraal-museum"]
+hours_source = "https://www.centraalmuseum.nl/en/plan-your-visit"
+checked = 2026-10-29
+drafted_by = "agent"
+status = "confirmed"
+estimates = ["visit_min", "visit_typical", "lat", "lon", "price"]
+status_reason = "auto 2026-10-29: hours on centraalmuseum.nl match OpenStreetMap relation/6636453 for the next 366 days"

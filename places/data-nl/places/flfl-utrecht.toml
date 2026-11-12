@@ -1,0 +1,37 @@
+id = "flfl-utrecht"
+name = "FLFL"
+kind = "food"
+category = "restaurant"
+tags = []
+municipality = "Utrecht"
+lat = 52.090583
+lon = 5.120852
+osm = "node/874305238"
+website = "https://flfl.nl/locaties/utrecht/"
+
+hours = "Mo-We,Fr 11:30-20:00; Th 11:30-20:30; Sa-Su 12:00-20:00"
+hours_note = "Venue's own site could not be read on 2026-10-29: the site answered HTTP 403 to a plain request. Hours are from OpenStreetMap only. Price band is a guess."
+last_entry_min = 0
+daylight_only = false
+weather = "indoor"
+
+visit_min = 45
+visit_typical = 75
+price = "€€"
+booking = "no"
+
+cuisine = ["vegetarian-friendly", "vegan-friendly"]
+meals = ["lunch", "dinner", "snack", "drinks"]
+diet = ["vegetarian", "vegan"]
+
+description = """A plant-based falafel restaurant in the old centre, open for lunch and an early dinner. The map entry says all of its food is vegan."""
+priority = 2
+
+[provenance]
+sources = ["https://www.openstreetmap.org/node/874305238", "https://flfl.nl/locaties/utrecht/"]
+hours_source = "https://www.openstreetmap.org/node/874305238"
+checked = 2026-10-29
+drafted_by = "agent"
+status = "confirmed"
+estimates = ["visit_min", "visit_typical", "lat", "lon", "hours", "price"]
+status_reason = "provisional 2026-10-29: hours come from openstreetmap.org, not the venue's own site (flfl.nl); confirmed unchecked until the trust mechanic"

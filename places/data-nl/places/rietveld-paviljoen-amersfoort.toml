@@ -1,0 +1,33 @@
+id = "rietveld-paviljoen-amersfoort"
+name = "Rietveld Paviljoen"
+kind = "sight"
+category = "museum"
+tags = ["art", "architecture", "design", "indoor"]
+municipality = "Amersfoort"
+lat = 52.151791
+lon = 5.384030
+osm = "node/467171030"
+website = "https://033rietveldpaviljoen.nl/"
+
+hours = "Th-Su 12:00-17:00; Jan 01 off; Dec 25-Dec 26 off"
+hours_note = "Opening from 12:00 Thursday to Sunday is from the venue's own page; the 17:00 closing time is from OpenStreetMap. Closed 25 and 26 December and 1 January (dates given for 2025/26). Ticket price and Museumkaart not found, so the price band is a guess. Zonnehof 8. That Rietveld designed the building is general knowledge, not from the page."
+last_entry_min = 0
+daylight_only = false
+weather = "indoor"
+
+visit_min = 30
+visit_typical = 60
+price = "€"
+booking = "no"
+
+description = """A centre for photography and visual culture, described as the first art hall in the Netherlands, dating from 1959, in a building designed by Gerrit Rietveld. It is open from Thursday to Sunday afternoons."""
+priority = 3
+
+[provenance]
+sources = ["https://033rietveldpaviljoen.nl/", "https://www.openstreetmap.org/node/467171030"]
+hours_source = "https://033rietveldpaviljoen.nl/"
+checked = 2026-10-29
+drafted_by = "agent"
+status = "confirmed"
+estimates = ["visit_min", "visit_typical", "lat", "lon", "price", "hours"]
+status_reason = "venue hours 2026-10-29: from 033rietveldpaviljoen.nl, not compared with OSM"

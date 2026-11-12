@@ -1,0 +1,33 @@
+id = "burcht-van-leiden"
+name = "Burcht van Leiden"
+kind = "sight"
+category = "monument"
+tags = ["history", "viewpoint", "walk", "free", "outdoor", "architecture"]
+municipality = "Leiden"
+lat = 52.158986
+lon = 4.492426
+osm = "way/30714513"
+website = "https://www.visitleiden.nl/en/locations/2380897422/de-burcht"
+
+hours = "08:00-20:00"
+hours_note = "Free to enter. Visit Leiden publishes no hours; Fietsnetwerk says 08:00-20:00 daily (used), another listing says 08:00-22:00 and NS Dagje Uit gives shorter weekday and weekend hours. Treat as unconfirmed. Entrance gate on Burgsteeg."
+last_entry_min = 0
+daylight_only = true
+weather = "outdoor"
+
+visit_min = 15
+visit_typical = 30
+price = "free"
+booking = "no"
+
+description = """An early medieval ring-wall fortress on an artificial hill in the middle of the old town. A short climb and the wall walk give a view over the roofs and churches."""
+priority = 1
+
+[provenance]
+sources = ["https://www.visitleiden.nl/en/locations/2380897422/de-burcht", "https://www.fietsnetwerk.nl/en/places/leiden-castle-leiden/"]
+hours_source = "https://www.fietsnetwerk.nl/en/places/leiden-castle-leiden/"
+checked = 2026-10-29
+drafted_by = "agent"
+status = "confirmed"
+estimates = ["visit_min", "visit_typical", "lat", "lon", "hours"]
+status_reason = "provisional 2026-10-29: hours come from fietsnetwerk.nl, not the venue's own site (visitleiden.nl); confirmed unchecked until the trust mechanic"

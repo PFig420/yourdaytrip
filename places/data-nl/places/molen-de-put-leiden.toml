@@ -1,0 +1,33 @@
+id = "molen-de-put-leiden"
+name = "Molen De Put"
+kind = "sight"
+category = "monument"
+tags = ["windmills", "history", "local-life", "outdoor"]
+municipality = "Leiden"
+lat = 52.161353
+lon = 4.481938
+osm = "node/13026290615"
+website = "https://www.molendeput.nl"
+
+hours = "Sa 11:00-16:00"
+hours_note = "Hours are from OpenStreetMap. The mill's own site says only that it is normally open on Saturdays and points to a 'Zaterdag open?' page (readable on 2026-10-29, though an earlier try returned 404). The mill grinds only when there is wind; no price is listed (assumed free). Hours checked on the venue's own site on 2026-10-29 (https://www.molendeput.nl/home/zaterdag-open.html; saved page cache-nl/raw/molen-de-put-leiden__3.html); they match OpenStreetMap. The mill aims to open every Saturday 11:00-16:00, run by volunteers, with listed special dates; wind and weather decide whether it turns."
+last_entry_min = 0
+daylight_only = false
+weather = "outdoor"
+
+visit_min = 20
+visit_typical = 30
+price = "free"
+booking = "no"
+
+description = """A small corn mill on a bastion beside the Morspoort, run by volunteer millers who open it on Saturdays. It grinds when there is enough wind."""
+priority = 3
+
+[provenance]
+sources = ["https://www.molendeput.nl", "https://www.openstreetmap.org/node/13026290615", "https://www.molendeput.nl/home/zaterdag-open.html"]
+hours_source = "https://www.molendeput.nl/home/zaterdag-open.html"
+checked = 2026-10-29
+drafted_by = "agent"
+status = "confirmed"
+estimates = ["visit_min", "visit_typical", "lat", "lon", "price"]
+status_reason = "auto 2026-10-29: hours on molendeput.nl match OpenStreetMap node/13026290615 for the next 366 days"

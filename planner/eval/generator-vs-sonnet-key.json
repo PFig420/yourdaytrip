@@ -1,0 +1,42 @@
+{
+ "r23": {
+  "A": "sonnet",
+  "B": "generator"
+ },
+ "r11": {
+  "A": "sonnet",
+  "B": "generator"
+ },
+ "r28": {
+  "A": "sonnet",
+  "B": "generator"
+ },
+ "r47": {
+  "A": "generator",
+  "B": "sonnet"
+ },
+ "r05": {
+  "A": "generator",
+  "B": "sonnet"
+ },
+ "r06": {
+  "A": "sonnet",
+  "B": "generator"
+ },
+ "r40": {
+  "A": "sonnet",
+  "B": "generator"
+ },
+ "r08": {
+  "A": "sonnet",
+  "B": "generator"
+ },
+ "r26": {
+  "A": "generator",
+  "B": "sonnet"
+ },
+ "r46": {
+  "A": "sonnet",
+  "B": "generator"
+ }
+}

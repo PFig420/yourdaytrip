@@ -1,0 +1,34 @@
+id = "universiteitsmuseum-oude-hortus-utrecht"
+name = "Universiteitsmuseum and Oude Hortus"
+kind = "sight"
+category = "museum"
+tags = ["science", "botanical", "garden", "university", "history", "family"]
+municipality = "Utrecht"
+lat = 52.084827
+lon = 5.125725
+osm = "node/250739191"
+website = "https://umu.nl"
+
+hours = "Tu-Su 10:00-17:00"
+hours_note = "Hours, ticket inclusion and the free Museumkaart come from the Oude Hortus page; price not found. The garden is outdoors and is better in dry weather. Lange Nieuwstraat 106. Closed Mondays."
+last_entry_min = 0
+daylight_only = false
+weather = "mixed"
+
+visit_min = 60
+visit_typical = 90
+price = "€€"
+booking = "no"
+museumkaart = true
+
+description = """The university museum and, behind it, the former botanical garden of Utrecht University, with historic greenhouses and a medicinal garden. A museum ticket includes the garden."""
+priority = 2
+
+[provenance]
+sources = ["https://umu.nl/over-umu/oude-hortus/", "https://www.openstreetmap.org/node/250739191"]
+hours_source = "https://umu.nl/over-umu/oude-hortus/"
+checked = 2026-10-29
+drafted_by = "agent"
+status = "confirmed"
+estimates = ["visit_min", "visit_typical", "lat", "lon", "price"]
+status_reason = "auto 2026-10-29: hours on umu.nl match OpenStreetMap node/250739191 for the next 366 days"

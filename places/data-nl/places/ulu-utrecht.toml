@@ -1,0 +1,36 @@
+id = "ulu-utrecht"
+name = "Ulu"
+kind = "food"
+category = "restaurant"
+tags = []
+municipality = "Utrecht"
+lat = 52.095215
+lon = 5.122937
+osm = "node/101440590"
+website = "https://ulubar.nl/"
+
+hours = "Tu-Th,Su 17:00-23:00; Fr,Sa 17:00-24:00"
+hours_note = "Hours from the venue's own site on 2026-10-29 (https://ulubar.nl/; saved page cache-nl/raw/ulu-utrecht__1.html): Tu-Th,Su 17:00-23:00; Fr,Sa 17:00-24:00. OpenStreetMap had: Tu-Su 17:00-02:00. The own-site value is used. Monday closed. Price band is a guess."
+last_entry_min = 0
+daylight_only = false
+weather = "indoor"
+
+visit_min = 45
+visit_typical = 75
+price = "€€"
+booking = "no"
+
+cuisine = ["indonesian"]
+meals = ["dinner", "drinks"]
+
+description = """An Indonesian restaurant and bar north of the centre, open in the evenings from Tuesday to Sunday."""
+priority = 3
+
+[provenance]
+sources = ["https://www.openstreetmap.org/node/101440590", "https://ulubar.nl/"]
+hours_source = "https://ulubar.nl/"
+checked = 2026-10-29
+drafted_by = "agent"
+status = "confirmed"
+estimates = ["visit_min", "visit_typical", "lat", "lon", "price"]
+status_reason = "venue hours 2026-10-29: from ulubar.nl, not compared with OSM"

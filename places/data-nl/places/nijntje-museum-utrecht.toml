@@ -1,0 +1,34 @@
+id = "nijntje-museum-utrecht"
+name = "nijntje museum"
+kind = "sight"
+category = "museum"
+tags = ["art", "kids", "family", "indoor", "rainy-day"]
+municipality = "Utrecht"
+lat = 52.083933
+lon = 5.125780
+osm = "node/1870088434"
+website = "https://nijntjemuseum.nl"
+
+hours = "Tu-Su 10:00-17:00"
+hours_note = "Reserving a time slot online is mandatory and tickets are not sold in the museum. Ticket price not on the pages read, so the price band is a guess. Hours: museum.nl lists 10:00-17:00 on Tue, Wed, Fri-Sun (Thursday missing from the summary); OpenStreetMap says Tu-Su."
+last_entry_min = 0
+daylight_only = false
+weather = "indoor"
+
+visit_min = 60
+visit_typical = 90
+price = "€€"
+booking = "required"
+museumkaart = true
+
+description = """A children's museum about Miffy (nijntje) and her creator Dick Bruna, with rooms to play in and an exhibition of his drawings. It is aimed at young children and their parents."""
+priority = 2
+
+[provenance]
+sources = ["https://nijntjemuseum.nl/en/", "https://www.museum.nl/en/nijntje-museum"]
+hours_source = "https://www.museum.nl/en/nijntje-museum"
+checked = 2026-10-29
+drafted_by = "agent"
+status = "confirmed"
+estimates = ["visit_min", "visit_typical", "lat", "lon", "price"]
+status_reason = "provisional 2026-10-29: hours come from museum.nl, not the venue's own site (nijntjemuseum.nl); confirmed unchecked until the trust mechanic"

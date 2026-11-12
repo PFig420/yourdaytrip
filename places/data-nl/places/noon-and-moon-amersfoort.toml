@@ -1,0 +1,36 @@
+id = "noon-and-moon-amersfoort"
+name = "Noon & Moon"
+kind = "food"
+category = "cafe"
+tags = []
+municipality = "Amersfoort"
+lat = 52.151200
+lon = 5.391964
+osm = "node/2672601440"
+website = "https://www.noonandmoon.nl/"
+
+hours = "Tu-Th,Su 12:00-20:00; Fr,Sa 12:00-22:00"
+hours_note = "Hours from the venue's own site on 2026-10-29 (https://www.noonandmoon.nl/contact; saved page cache-nl/raw/noon-and-moon-amersfoort__2.html): Tu-Th,Su 12:00-20:00; Fr,Sa 12:00-22:00. OpenStreetMap had: Tu-Su 12:00-20:00. The own-site value is used. Price band is a guess."
+last_entry_min = 0
+daylight_only = false
+weather = "indoor"
+
+visit_min = 45
+visit_typical = 75
+price = "€€"
+booking = "no"
+
+cuisine = ["cafe", "dutch", "pancakes"]
+meals = ["lunch", "dinner", "snack", "drinks"]
+
+description = """A small place south of the centre serving sandwiches, pancakes and tacos, open from noon to early evening, closed on Mondays."""
+priority = 3
+
+[provenance]
+sources = ["https://www.openstreetmap.org/node/2672601440", "https://www.noonandmoon.nl/", "https://www.noonandmoon.nl/contact"]
+hours_source = "https://www.noonandmoon.nl/contact"
+checked = 2026-10-29
+drafted_by = "agent"
+status = "confirmed"
+estimates = ["visit_min", "visit_typical", "lat", "lon", "price"]
+status_reason = "venue hours 2026-10-29: from noonandmoon.nl, not compared with OSM"

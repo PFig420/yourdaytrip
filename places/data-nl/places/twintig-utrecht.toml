@@ -1,0 +1,36 @@
+id = "twintig-utrecht"
+name = "Twintig"
+kind = "food"
+category = "restaurant"
+tags = []
+municipality = "Utrecht"
+lat = 52.092347
+lon = 5.119456
+osm = "node/874056610"
+website = "https://www.twintig-utrecht.nl"
+
+hours = "Fr-Su 09:00-02:00; Mo-Th 09:00-01:00"
+hours_note = "Hours checked on the venue's own site on 2026-10-29 (https://twintig-utrecht.nl/; saved page cache-nl/raw/twintig-utrecht__1.html); they match OpenStreetMap. Price band is a guess."
+last_entry_min = 0
+daylight_only = false
+weather = "indoor"
+
+visit_min = 45
+visit_typical = 75
+price = "€€"
+booking = "no"
+
+cuisine = ["dutch"]
+meals = ["lunch", "dinner", "snack", "drinks"]
+
+description = """A Dutch restaurant in the old centre, open from breakfast until after midnight every day."""
+priority = 3
+
+[provenance]
+sources = ["https://www.openstreetmap.org/node/874056610", "https://www.twintig-utrecht.nl", "https://twintig-utrecht.nl/"]
+hours_source = "https://twintig-utrecht.nl/"
+checked = 2026-10-29
+drafted_by = "agent"
+status = "confirmed"
+estimates = ["visit_min", "visit_typical", "lat", "lon", "price"]
+status_reason = "auto 2026-10-29: hours on twintig-utrecht.nl match OpenStreetMap node/874056610 for the next 366 days"

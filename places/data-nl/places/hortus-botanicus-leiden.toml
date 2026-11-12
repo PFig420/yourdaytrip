@@ -1,0 +1,35 @@
+id = "hortus-botanicus-leiden"
+name = "Hortus botanicus Leiden"
+kind = "sight"
+category = "park"
+tags = ["botanical", "garden", "science", "history", "nature", "outdoor", "family"]
+municipality = "Leiden"
+lat = 52.155924
+lon = 4.483884
+osm = "relation/18024327"
+website = "https://www.hortusleiden.nl"
+
+hours = "Mar 21-Sep 20 09:00-18:00; Sep 21-Mar 20 10:00-17:00; Oct 03 off; Dec 25-Jan 01 off"
+hours_note = "Booking not required; an online ticket costs 13.50 and skips the queue. The counter takes cards only. The Oude Sterrewacht exhibition has its own hours."
+last_entry_min = 0
+daylight_only = false
+weather = "mixed"
+
+visit_min = 60
+visit_typical = 90
+price = "€€€"
+ticket_eur = 14.0
+booking = "no"
+museumkaart = true
+
+description = """The oldest botanical garden in the Netherlands, founded in 1590 by the university. It holds a tropical glasshouse, a Japanese garden and the Siebold collection of plants."""
+priority = 1
+
+[provenance]
+sources = ["https://www.hortusleiden.nl/bezoek-info", "https://www.hortusleiden.nl/en"]
+hours_source = "https://www.hortusleiden.nl/bezoek-info"
+checked = 2026-10-29
+drafted_by = "agent"
+status = "confirmed"
+estimates = ["visit_min", "visit_typical", "lat", "lon"]
+status_reason = "auto 2026-10-29: hours on hortusleiden.nl match OpenStreetMap relation/18024327 for the next 366 days"

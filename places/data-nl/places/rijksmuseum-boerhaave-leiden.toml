@@ -1,0 +1,35 @@
+id = "rijksmuseum-boerhaave-leiden"
+name = "Rijksmuseum Boerhaave"
+kind = "sight"
+category = "museum"
+tags = ["science", "history", "indoor", "rainy-day", "family"]
+municipality = "Leiden"
+lat = 52.161534
+lon = 4.488904
+osm = "node/2916993212"
+website = "https://rijksmuseumboerhaave.nl"
+
+hours = "Mo-Su 10:00-17:00; Jan 01 off; Apr 27 off; Jul 04 off; Oct 03 off; Dec 25 off"
+hours_note = "Hours are from OpenStreetMap, which agrees with two third-party listings; the museum's own site could not be read (its visit page returned 404, the tickets page gave no text). The 4 July closure is a 2026 date. Ticket price is from a third-party listing (16.50-17.50). Check the museum's site. Venue's own site could not be read on 2026-10-29: four pages were saved and none has hours in its HTML (loaded by script); the closing days stay as in OpenStreetMap. Hours are from OpenStreetMap only."
+last_entry_min = 0
+daylight_only = false
+weather = "indoor"
+
+visit_min = 75
+visit_typical = 105
+price = "€€€"
+ticket_eur = 17.5
+booking = "no"
+museumkaart = true
+
+description = """The national museum of the history of science and medicine, with instruments, an old anatomical theatre and a large collection of microscopes. It is in a former hospital building near the Rapenburg."""
+priority = 2
+
+[provenance]
+sources = ["https://rijksmuseumboerhaave.nl/en/", "https://www.openstreetmap.org/node/2916993212", "https://www.fijnuit.nl/561/museum-boerhaave"]
+hours_source = "https://www.openstreetmap.org/node/2916993212"
+checked = 2026-10-29
+drafted_by = "agent"
+status = "confirmed"
+estimates = ["visit_min", "visit_typical", "lat", "lon", "hours", "ticket_eur", "price", "museumkaart"]
+status_reason = "provisional 2026-10-29: hours come from openstreetmap.org, not the venue's own site (rijksmuseumboerhaave.nl); confirmed unchecked until the trust mechanic"

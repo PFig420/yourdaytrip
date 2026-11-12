@@ -1,0 +1,37 @@
+id = "la-base-pizza-amersfoort"
+name = "La Base Pizza"
+kind = "food"
+category = "restaurant"
+tags = []
+municipality = "Amersfoort"
+lat = 52.156618
+lon = 5.393607
+osm = "node/2672776759"
+website = "https://www.labasepizza.nl/"
+
+hours = "Mo-Su 17:00-21:30"
+hours_note = "Venue's own site could not be read on 2026-10-29: the site answered HTTP 403 to a plain request. Hours are from OpenStreetMap only. Price band is a guess."
+last_entry_min = 0
+daylight_only = false
+weather = "indoor"
+
+visit_min = 45
+visit_typical = 75
+price = "€€"
+booking = "no"
+
+cuisine = ["international", "vegetarian-friendly", "vegan-friendly"]
+meals = ["dinner", "drinks"]
+diet = ["vegetarian", "vegan"]
+
+description = """A pizza restaurant near the Kamperbinnenpoort, open for dinner every day. The map entry lists vegetarian and vegan pizzas."""
+priority = 3
+
+[provenance]
+sources = ["https://www.openstreetmap.org/node/2672776759", "https://www.labasepizza.nl/"]
+hours_source = "https://www.openstreetmap.org/node/2672776759"
+checked = 2026-10-29
+drafted_by = "agent"
+status = "confirmed"
+estimates = ["visit_min", "visit_typical", "lat", "lon", "hours", "price"]
+status_reason = "provisional 2026-10-29: hours come from openstreetmap.org, not the venue's own site (labasepizza.nl); confirmed unchecked until the trust mechanic"

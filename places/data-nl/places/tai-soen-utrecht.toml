@@ -1,0 +1,36 @@
+id = "tai-soen-utrecht"
+name = "Tai Soen"
+kind = "food"
+category = "restaurant"
+tags = []
+municipality = "Utrecht"
+lat = 52.089270
+lon = 5.113836
+osm = "node/582755432"
+website = "https://www.taisoen.nl/"
+
+hours = "Mo-Su 12:00-22:00"
+hours_note = "Hours checked on the venue's own site on 2026-10-29 (https://www.taisoen.nl/; saved page cache-nl/raw/tai-soen-utrecht__1.html); they match OpenStreetMap. Price band is a guess."
+last_entry_min = 0
+daylight_only = false
+weather = "indoor"
+
+visit_min = 45
+visit_typical = 75
+price = "€€"
+booking = "no"
+
+cuisine = ["international"]
+meals = ["lunch", "dinner", "snack", "drinks"]
+
+description = """An Asian restaurant close to the station, open for lunch and dinner every day."""
+priority = 3
+
+[provenance]
+sources = ["https://www.openstreetmap.org/node/582755432", "https://www.taisoen.nl/"]
+hours_source = "https://www.taisoen.nl/"
+checked = 2026-10-29
+drafted_by = "agent"
+status = "confirmed"
+estimates = ["visit_min", "visit_typical", "lat", "lon", "price"]
+status_reason = "auto 2026-10-29: hours on taisoen.nl match OpenStreetMap node/582755432 for the next 366 days"

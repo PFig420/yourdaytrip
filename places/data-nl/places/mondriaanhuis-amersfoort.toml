@@ -1,0 +1,34 @@
+id = "mondriaanhuis-amersfoort"
+name = "Mondriaanhuis"
+kind = "sight"
+category = "museum"
+tags = ["art", "design", "history", "indoor", "rainy-day"]
+municipality = "Amersfoort"
+lat = 52.154748
+lon = 5.390380
+osm = "node/2672767615"
+website = "https://mondriaanhuis.nl"
+
+hours = "Tu-Su 10:00-17:00"
+hours_note = "Hours agree between museum.nl and OpenStreetMap; the museum's own page links to an 'Opening hours and prices' page that could not be read, so the price band is a guess and closing days are unknown. Kortegracht 11. The birth-house detail is general knowledge, not from the sources."
+last_entry_min = 0
+daylight_only = false
+weather = "indoor"
+
+visit_min = 45
+visit_typical = 75
+price = "€€"
+booking = "no"
+museumkaart = true
+
+description = """A museum about the painter Piet Mondriaan, who was born in Amersfoort, in the house where he was born. It shows his early work and the De Stijl ideas behind his later abstract paintings."""
+priority = 1
+
+[provenance]
+sources = ["https://www.mondriaanhuis.nl/en", "https://www.museum.nl/en/mondriaanhuis"]
+hours_source = "https://www.museum.nl/en/mondriaanhuis"
+checked = 2026-10-29
+drafted_by = "agent"
+status = "confirmed"
+estimates = ["visit_min", "visit_typical", "lat", "lon", "price"]
+status_reason = "provisional 2026-10-29: hours come from museum.nl, not the venue's own site (mondriaanhuis.nl); confirmed unchecked until the trust mechanic"

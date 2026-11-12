@@ -1,0 +1,29 @@
+# TEST FIXTURE (NL1-RegionsAndMotis.md 4): invented for the end-to-end test; not a real record.
+id = "fx-burcht"
+name = "Fixture Burcht"
+kind = "sight"
+category = "monument"
+tags = ["history","viewpoint"]
+municipality = "Leiden"
+lat = 52.1590
+lon = 4.4900
+hours = "Mo-Su 10:00-22:00"
+hours_note = ""
+last_entry_min = 0
+daylight_only = false
+weather = "outdoor"
+visit_min = 20
+visit_typical = 30
+price = "€€"
+booking = "no"
+
+description = """Fixture place for tests."""
+priority = 2
+
+[provenance]
+sources = ["fixture"]
+hours_source = "fixture"
+checked = 2026-10-29
+drafted_by = "fixture"
+status = "confirmed"
+estimates = []

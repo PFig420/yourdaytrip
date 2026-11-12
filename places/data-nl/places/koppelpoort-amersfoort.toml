@@ -1,0 +1,32 @@
+id = "koppelpoort-amersfoort"
+name = "Koppelpoort"
+kind = "sight"
+category = "monument"
+tags = ["history", "architecture", "canals", "free", "outdoor", "walk"]
+municipality = "Amersfoort"
+lat = 52.158984
+lon = 5.385309
+osm = "way/261680077"
+
+hours = "24/7"
+hours_note = "Seen from the outside; Wikipedia does not say the gate is open to visitors. Kleine Spui 32. A canal cruise passes through the arches. No own site to check on 2026-10-29: an outdoor place with no site of its own. Hours are from OpenStreetMap only."
+last_entry_min = 0
+daylight_only = true
+weather = "outdoor"
+
+visit_min = 10
+visit_typical = 20
+price = "free"
+booking = "no"
+
+description = """A gate that is half road gate and half canal gate, put up between 1380 and 1425 in the outer city wall. It stands where the canal leaves the old centre."""
+priority = 1
+
+[provenance]
+sources = ["https://nl.wikipedia.org/wiki/Koppelpoort"]
+hours_source = "https://www.openstreetmap.org/way/261680077"
+checked = 2026-10-29
+drafted_by = "agent"
+status = "confirmed"
+estimates = ["visit_min", "visit_typical", "hours"]
+status_reason = "provisional 2026-10-29: hours come from openstreetmap.org, not the venue's own site (no website set); confirmed unchecked until the trust mechanic"

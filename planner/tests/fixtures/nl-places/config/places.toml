@@ -1,0 +1,20 @@
+# TEST FIXTURE (NL1): a minimal Dutch places config, not data. Real Dutch config: places/config-nl/.
+[meals]
+lunch = "11:30-14:30"
+dinner = "17:30-21:30"
+snack = "14:30-17:30"
+drinks = "16:00-01:00"
+
+[walk]
+cluster_minutes = 10
+
+[freshness]
+stale_days = 180
+
+[area]
+municipalities = ["Leiden"]
+timezone = "Europe/Amsterdam"
+lat_min = 52.10
+lat_max = 52.25
+lon_min = 4.35
+lon_max = 4.60

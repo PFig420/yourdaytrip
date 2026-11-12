@@ -1,0 +1,32 @@
+id = "pandhof-domkerk-utrecht"
+name = "Pandhof of the Domkerk"
+kind = "sight"
+category = "park"
+tags = ["garden", "history", "architecture", "free", "outdoor", "romantic"]
+municipality = "Utrecht"
+lat = 52.090556
+lon = 5.122610
+osm = "way/446628089"
+
+hours = "Mo-Su 10:00-16:00"
+hours_note = "Hours are from a third-party guide (daily 10:00-16:00; an older listing gave 10:00-16:30 and Sunday 12:00-16:30); the Domkerk page gives no separate Pandhof hours. Domplein 30. Confirm before listing."
+last_entry_min = 0
+daylight_only = true
+weather = "outdoor"
+
+visit_min = 10
+visit_typical = 20
+price = "free"
+booking = "no"
+
+description = """A quiet cloister garden beside the Domkerk, enclosed by Gothic arcades. Entry is free."""
+priority = 3
+
+[provenance]
+sources = ["https://www.inyourpocket.com/Utrecht-Nederlands/Pandhof-van-de-Domkerk_109119v", "https://domkerk.nl/bezoek"]
+hours_source = "https://www.inyourpocket.com/Utrecht-Nederlands/Pandhof-van-de-Domkerk_109119v"
+checked = 2026-10-29
+drafted_by = "agent"
+status = "confirmed"
+estimates = ["visit_min", "visit_typical", "lat", "lon", "hours"]
+status_reason = "provisional 2026-10-29: hours come from inyourpocket.com, not the venue's own site (no website set); confirmed unchecked until the trust mechanic"

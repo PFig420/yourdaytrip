@@ -1,0 +1,36 @@
+id = "vooraf-en-toe-leiden"
+name = "Vooraf en toe"
+kind = "food"
+category = "cafe"
+tags = []
+municipality = "Leiden"
+lat = 52.157520
+lon = 4.492086
+osm = "node/297026139"
+website = "https://www.voorafentoe.nl/"
+
+hours = "Mo-We 08:00-17:00; Th-Su 08:00-23:00"
+hours_note = "Hours from the venue's own site on 2026-10-29 (https://voorafentoe.nl/; saved page cache-nl/raw/vooraf-en-toe-leiden__1.html): Mo-We 08:00-17:00; Th-Su 08:00-23:00. OpenStreetMap had: Su-We 08:00-17:00; Th-Sa 08:00-23:00. The own-site value is used. The kitchen is open every day from 10:00. Price band is a guess."
+last_entry_min = 0
+daylight_only = false
+weather = "indoor"
+
+visit_min = 45
+visit_typical = 75
+price = "€€"
+booking = "no"
+
+cuisine = ["cafe"]
+meals = ["lunch", "dinner", "snack", "drinks"]
+
+description = """A cafe in the centre that opens for breakfast and stays open until late from Thursday to Saturday."""
+priority = 2
+
+[provenance]
+sources = ["https://www.openstreetmap.org/node/297026139", "https://www.voorafentoe.nl/", "https://voorafentoe.nl/"]
+hours_source = "https://voorafentoe.nl/"
+checked = 2026-10-29
+drafted_by = "agent"
+status = "confirmed"
+estimates = ["visit_min", "visit_typical", "lat", "lon", "price"]
+status_reason = "venue hours 2026-10-29: from voorafentoe.nl, not compared with OSM"

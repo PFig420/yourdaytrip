@@ -1,0 +1,36 @@
+id = "t-lieve-vrouwtje-amersfoort"
+name = "'t Lieve Vrouwtje"
+kind = "food"
+category = "restaurant"
+tags = []
+municipality = "Amersfoort"
+lat = 52.155659
+lon = 5.388141
+osm = "node/2672770867"
+website = "https://www.lievevrouwtje.nl/"
+
+hours = "Mo-Th,Su 12:00-23:00; Fr,Sa 12:00-01:00"
+hours_note = "Hours from the venue's own site on 2026-10-29 (https://www.lievevrouwtje.nl/contact/; saved page cache-nl/raw/t-lieve-vrouwtje-amersfoort__2.html): Mo-Th,Su 12:00-23:00; Fr,Sa 12:00-01:00. OpenStreetMap had: Mo-Su 12:00-23:00. The own-site value is used. Restaurant hours; the kitchen has separate hours. Price band is a guess."
+last_entry_min = 0
+daylight_only = false
+weather = "indoor"
+
+visit_min = 45
+visit_typical = 75
+price = "€€"
+booking = "no"
+
+cuisine = ["dutch"]
+meals = ["lunch", "dinner", "snack", "drinks"]
+
+description = """A restaurant with regional cooking beside the Lieve Vrouwekerkhof, open for lunch and dinner every day."""
+priority = 2
+
+[provenance]
+sources = ["https://www.openstreetmap.org/node/2672770867", "https://www.lievevrouwtje.nl/", "https://www.lievevrouwtje.nl/contact/"]
+hours_source = "https://www.lievevrouwtje.nl/contact/"
+checked = 2026-10-29
+drafted_by = "agent"
+status = "confirmed"
+estimates = ["visit_min", "visit_typical", "lat", "lon", "price"]
+status_reason = "venue hours 2026-10-29: from lievevrouwtje.nl, not compared with OSM"

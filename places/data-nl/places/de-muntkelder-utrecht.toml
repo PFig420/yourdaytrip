@@ -1,0 +1,37 @@
+id = "de-muntkelder-utrecht"
+name = "De Muntkelder"
+kind = "food"
+category = "restaurant"
+tags = []
+municipality = "Utrecht"
+lat = 52.093268
+lon = 5.117027
+osm = "node/874098902"
+website = "https://demuntkelder.nl/"
+
+hours = "Tu-Su 12:00-21:00; Mo 17:00-21:00"
+hours_note = "Venue's own site could not be read on 2026-10-29: the page has no hours in its HTML (bookings run through a Zenchef widget). Hours are from OpenStreetMap only. Price band is a guess."
+last_entry_min = 0
+daylight_only = false
+weather = "indoor"
+
+visit_min = 45
+visit_typical = 75
+price = "€€"
+booking = "no"
+
+cuisine = ["pancakes", "dutch"]
+meals = ["lunch", "dinner", "snack", "drinks"]
+diet = ["vegetarian"]
+
+description = """A pancake restaurant in a cellar by the Oudegracht, open for lunch and dinner and for dinner only on Mondays. The map entry says vegetarian pancakes are available."""
+priority = 2
+
+[provenance]
+sources = ["https://www.openstreetmap.org/node/874098902", "https://demuntkelder.nl/"]
+hours_source = "https://www.openstreetmap.org/node/874098902"
+checked = 2026-10-29
+drafted_by = "agent"
+status = "confirmed"
+estimates = ["visit_min", "visit_typical", "lat", "lon", "hours", "price"]
+status_reason = "provisional 2026-10-29: hours come from openstreetmap.org, not the venue's own site (demuntkelder.nl); confirmed unchecked until the trust mechanic"

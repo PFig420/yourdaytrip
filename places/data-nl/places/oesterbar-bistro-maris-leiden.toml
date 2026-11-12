@@ -1,0 +1,36 @@
+id = "oesterbar-bistro-maris-leiden"
+name = "Oesterbar Bistro Maris"
+kind = "food"
+category = "restaurant"
+tags = []
+municipality = "Leiden"
+lat = 52.157104
+lon = 4.486798
+osm = "node/2774027429"
+website = "https://bistromaris.nl/"
+
+hours = "Mo-Th 17:30-00:00; Fr-Sa 12:00-00:00"
+hours_note = "Hours checked on the venue's own site on 2026-10-29 (https://bistromaris.nl/; saved page cache-nl/raw/oesterbar-bistro-maris-leiden__1.html); they match OpenStreetMap. Price band is a guess."
+last_entry_min = 0
+daylight_only = false
+weather = "indoor"
+
+visit_min = 45
+visit_typical = 75
+price = "€€€"
+booking = "no"
+
+cuisine = ["seafood"]
+meals = ["lunch", "dinner", "snack", "drinks"]
+
+description = """An oyster bar and bistro near the Rapenburg, open for dinner on weekdays and from noon on Fridays and Saturdays."""
+priority = 3
+
+[provenance]
+sources = ["https://www.openstreetmap.org/node/2774027429", "https://bistromaris.nl/"]
+hours_source = "https://bistromaris.nl/"
+checked = 2026-10-29
+drafted_by = "agent"
+status = "confirmed"
+estimates = ["visit_min", "visit_typical", "lat", "lon", "price"]
+status_reason = "auto 2026-10-29: hours on bistromaris.nl match OpenStreetMap node/2774027429 for the next 366 days"

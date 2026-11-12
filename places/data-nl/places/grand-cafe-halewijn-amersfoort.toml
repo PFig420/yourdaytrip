@@ -1,0 +1,37 @@
+id = "grand-cafe-halewijn-amersfoort"
+name = "Grand-Café Halewijn"
+kind = "food"
+category = "cafe"
+tags = []
+municipality = "Amersfoort"
+lat = 52.156664
+lon = 5.388888
+osm = "node/2672769015"
+website = "https://grandcafehalewijn.nl/"
+
+hours = "Tu-Th,Su 09:00-18:00; Fr,Sa 08:00-18:00"
+hours_note = "Hours from the venue's own site on 2026-10-29 (https://grandcafehalewijn.nl/contact/; saved page cache-nl/raw/grand-cafe-halewijn-amersfoort__2.html): Tu-Th,Su 09:00-18:00; Fr,Sa 08:00-18:00. OpenStreetMap had: Mo-Su 09:00-18:00. The own-site value is used. Open Tuesday to Sunday from 09:00 to 18:00, and from 08:00 on market days (Friday and Saturday); OpenStreetMap had Monday open. Price band is a guess."
+last_entry_min = 0
+daylight_only = false
+weather = "indoor"
+
+visit_min = 45
+visit_typical = 75
+price = "€€"
+booking = "no"
+
+cuisine = ["cafe", "vegetarian-friendly", "vegan-friendly"]
+meals = ["lunch", "snack", "drinks"]
+diet = ["vegetarian", "vegan", "gluten-free"]
+
+description = """A grand cafe near the Hof, open every day from morning to late afternoon. The map entry lists vegetarian, vegan and gluten-free options."""
+priority = 2
+
+[provenance]
+sources = ["https://www.openstreetmap.org/node/2672769015", "https://grandcafehalewijn.nl/", "https://grandcafehalewijn.nl/contact/"]
+hours_source = "https://grandcafehalewijn.nl/contact/"
+checked = 2026-10-29
+drafted_by = "agent"
+status = "confirmed"
+estimates = ["visit_min", "visit_typical", "lat", "lon", "price"]
+status_reason = "venue hours 2026-10-29: from grandcafehalewijn.nl, not compared with OSM"

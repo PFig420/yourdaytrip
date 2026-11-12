@@ -1,0 +1,31 @@
+# Region: Aveiro and Porto day trips. Reproduces the behaviour before regions existed (NL1-RegionsAndMotis.md 1).
+id = "aveiro"
+name = "Aveiro and Porto"
+timezone = "Europe/Lisbon"
+places_data = "places/data"
+places_config = "places/config"
+holidays = "pt"                    # national rules in places/holidays.py
+credits = []                       # extra disclaimer lines
+map = "osm_cache"                  # rides and walks follow the OSM path cache (data/paths)
+
+[engine]
+kind = "python"
+config_dir = "engine/config"
+
+[[origins]]
+id = "porto-campanha"
+name = "Porto Campanhã"
+lat = 41.14871926
+lon = -8.584835348
+
+[[origins]]
+id = "porto-sao-bento"
+name = "Porto São Bento"
+lat = 41.14556679
+lon = -8.610221145
+
+[[origins]]
+id = "aveiro-station"
+name = "Aveiro station"
+lat = 40.64342677
+lon = -8.640761068

@@ -1,0 +1,34 @@
+id = "kunsthal-kade-amersfoort"
+name = "Kunsthal KAdE"
+kind = "sight"
+category = "museum"
+tags = ["art", "design", "architecture", "indoor", "rainy-day"]
+municipality = "Amersfoort"
+lat = 52.159106
+lon = 5.383090
+osm = "node/2831357396"
+website = "https://www.kunsthalkade.nl"
+
+hours = "Tu-Su 10:00-17:00"
+hours_note = "Tuesday to Sunday 10:00-17:00 from the gallery's own page; no closing days or ticket price stated there, so the price band is a guess. Eemplein 77 (Eemhuis)."
+last_entry_min = 0
+daylight_only = false
+weather = "indoor"
+
+visit_min = 45
+visit_typical = 75
+price = "€€"
+booking = "no"
+museumkaart = true
+
+description = """A contemporary art gallery in the Eemhuis building on the Eemplein, with changing exhibitions. It is on the north-west side of the centre, near the Koppelpoort."""
+priority = 2
+
+[provenance]
+sources = ["https://www.kunsthalkade.nl/en/", "https://www.museum.nl/en/kunsthal-kade"]
+hours_source = "https://www.kunsthalkade.nl/en/"
+checked = 2026-10-29
+drafted_by = "agent"
+status = "confirmed"
+estimates = ["visit_min", "visit_typical", "lat", "lon", "price"]
+status_reason = "auto 2026-10-29: hours on kunsthalkade.nl match OpenStreetMap node/2831357396 for the next 366 days"

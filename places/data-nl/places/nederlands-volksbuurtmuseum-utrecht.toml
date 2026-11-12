@@ -1,0 +1,33 @@
+id = "nederlands-volksbuurtmuseum-utrecht"
+name = "Nederlands Volksbuurtmuseum"
+kind = "sight"
+category = "museum"
+tags = ["history", "local-life", "indoor", "family"]
+municipality = "Utrecht"
+lat = 52.095238
+lon = 5.114699
+osm = "node/1804716417"
+website = "https://volksbuurtmuseum.nl"
+
+hours = "Tu-Su 11:00-17:00"
+hours_note = "Price, closing days and Museumkaart not found on the page read; price band is a guess. Waterstraat 27. Closed Mondays."
+last_entry_min = 0
+daylight_only = false
+weather = "indoor"
+
+visit_min = 45
+visit_typical = 75
+price = "€€"
+booking = "no"
+
+description = """A museum about everyday life in Dutch neighbourhoods, with guided tours on offer. It stands in the Wijk C district, west of the centre."""
+priority = 3
+
+[provenance]
+sources = ["https://volksbuurtmuseum.nl"]
+hours_source = "https://volksbuurtmuseum.nl"
+checked = 2026-10-29
+drafted_by = "agent"
+status = "confirmed"
+estimates = ["visit_min", "visit_typical", "lat", "lon", "price"]
+status_reason = "auto 2026-10-29: hours on volksbuurtmuseum.nl match OpenStreetMap node/1804716417 for the next 366 days"

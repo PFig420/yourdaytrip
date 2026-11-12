@@ -1,0 +1,35 @@
+id = "american-pilgrim-museum-leiden"
+name = "Leiden American Pilgrim Museum"
+kind = "sight"
+category = "museum"
+tags = ["history", "indoor", "religious"]
+municipality = "Leiden"
+lat = 52.157445
+lon = 4.488287
+osm = "node/5020873971"
+website = "https://www.pieterskerk.com/en/pilgrim-museum/"
+
+hours = "We-Fr 14:00-17:00; Sa,Su 12:00-17:00"
+hours_note = "Tickets sold in Museumcafé Pieter, card payment only. Guided tours Wednesday 13:00 in English (book online). The Museumkaart is not yet valid. No closing days are listed on the page."
+last_entry_min = 0
+daylight_only = false
+weather = "indoor"
+
+visit_min = 30
+visit_typical = 45
+price = "€€"
+ticket_eur = 7.5
+booking = "no"
+museumkaart = false
+
+description = """A small museum in one of the oldest houses in the city, about the Pilgrim Fathers' years in Leiden before they sailed for America. The entrance is through Museumcafé Pieter on Kloksteeg."""
+priority = 3
+
+[provenance]
+sources = ["https://www.pieterskerk.com/en/pilgrim-museum/"]
+hours_source = "https://www.pieterskerk.com/en/pilgrim-museum/"
+checked = 2026-10-29
+drafted_by = "agent"
+status = "confirmed"
+estimates = ["visit_min", "visit_typical", "lat", "lon"]
+status_reason = "venue hours 2026-10-29: from pieterskerk.com, not compared with OSM"

@@ -1,0 +1,33 @@
+id = "canal-cruise-amersfoort"
+name = "Amersfoort canal cruise (Waterlijn)"
+kind = "activity"
+category = "activity"
+tags = ["boat", "canals", "history", "romantic", "outdoor"]
+municipality = "Amersfoort"
+lat = 52.155819
+lon = 5.389472
+osm = "node/2672773781"
+website = "https://www.amersfoort-rondvaarten.nl/"
+
+hours = "Apr-Oct Tu-Su 10:30-17:00; Apr-Oct Mo 13:30-17:00"
+hours_note = "No hours: the operator's page gives no departure times or prices. 'Ons vaarseizoen eindigt dit jaar op zondag 1 november' (2026); the shop (Krommestraat 3) is open Mon 13:30-16:00 and Tue-Sun 10:30-16:30 until then. Boats can sell out at weekends; tickets are not refundable. Trip length 45-75 minutes from aggregators. Dated season: do not list after 1 November without a new season start."
+last_entry_min = 0
+daylight_only = false
+weather = "outdoor"
+
+visit_min = 45
+visit_typical = 60
+price = "€€"
+booking = "recommended"
+
+description = """An open-boat trip along the canals of the old centre, passing under the arches of the Koppelpoort. It runs in the boating season, which ends on 1 November this year."""
+priority = 3
+
+[provenance]
+sources = ["https://www.amersfoort-rondvaarten.nl/", "https://www.dagjeweg.nl/tip/11346/Waterlijn-Rondvaarten-Amersfoort"]
+hours_source = ""
+checked = 2026-10-29
+drafted_by = "pedro"
+status = "confirmed"
+estimates = ["visit_min", "visit_typical", "lat", "lon", "price"]
+status_reason = "venue hours 2026-10-29: from , not compared with OSM"

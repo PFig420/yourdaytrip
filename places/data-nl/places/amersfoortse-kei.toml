@@ -1,0 +1,32 @@
+id = "amersfoortse-kei"
+name = "Amersfoortse Kei"
+kind = "sight"
+category = "monument"
+tags = ["history", "local-life", "free", "outdoor"]
+municipality = "Amersfoort"
+lat = 52.152742
+lon = 5.386712
+osm = "node/1479247515"
+
+hours = "24/7"
+hours_note = "Open-air monument. The boulder has moved several times (1672, 1903, 1932, 1954 pedestal); Wikipedia does not confirm its current spot, so the position is the OpenStreetMap memorial near the Arnhemsestraat. No own site to check on 2026-10-29: an outdoor place with no site of its own. Hours are from OpenStreetMap only."
+last_entry_min = 0
+daylight_only = true
+weather = "outdoor"
+
+visit_min = 10
+visit_typical = 15
+price = "free"
+booking = "no"
+
+description = """A large boulder that gave Amersfoort its nickname, Keistad. In 1661 around 400 residents hauled it into the town on a sled."""
+priority = 3
+
+[provenance]
+sources = ["https://nl.wikipedia.org/wiki/Amersfoortse_Kei"]
+hours_source = "https://www.openstreetmap.org/node/1479247515"
+checked = 2026-10-29
+drafted_by = "agent"
+status = "confirmed"
+estimates = ["visit_min", "visit_typical", "lat", "lon", "hours"]
+status_reason = "provisional 2026-10-29: hours come from openstreetmap.org, not the venue's own site (no website set); confirmed unchecked until the trust mechanic"

@@ -1,0 +1,28 @@
+# Dutch vocabulary (NL2-DutchPlaces.md section 2). Extend the lists here, never ad hoc in a record.
+
+kinds = ["sight", "activity", "food", "drink"]
+sight_categories = ["museum", "church", "monument", "architecture", "beach", "nature", "viewpoint", "park",
+                    "neighbourhood", "market", "activity"]
+food_categories = ["restaurant", "cafe", "pastry", "bar"]
+weather = ["indoor", "outdoor", "mixed"]
+prices = ["free", "€", "€€", "€€€"]
+bookings = ["no", "recommended", "required"]
+meals = ["lunch", "dinner", "snack", "drinks"]
+statuses = ["draft", "confirmed", "rejected"]
+diets = ["vegetarian", "vegan", "halal", "gluten-free"]
+
+tags = [
+  # themes carried over from Aveiro
+  "history", "religious", "art", "architecture", "science", "local-life", "street-art",
+  # Dutch themes
+  "canals", "windmills", "golden-age", "university", "botanical", "cheese", "markets", "cycling-route", "design",
+  "war-history",
+  # setting
+  "beach", "nature", "walk", "viewpoint", "garden", "boat",
+  # audience
+  "family", "kids", "romantic", "nightlife", "rainy-day", "free",
+  # weather
+  "indoor", "outdoor",
+]
+cuisine = ["dutch", "indonesian", "pancakes", "bakery", "cafe", "brown-cafe", "beer", "seafood",
+           "vegetarian-friendly", "vegan-friendly", "halal", "international", "coffee"]

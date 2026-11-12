@@ -1,0 +1,33 @@
+id = "sonnenborgh-utrecht"
+name = "Sonnenborgh Museum and Observatory"
+kind = "sight"
+category = "museum"
+tags = ["science", "history", "university", "indoor"]
+municipality = "Utrecht"
+lat = 52.085342
+lon = 5.129167
+osm = "relation/6636475"
+website = "https://www.sonnenborgh.nl"
+
+hours = "Tu-Fr 11:00-17:00; Sa,Su 13:00-17:00"
+hours_note = "Hours from the museum's own page; it mentions holidays on which Sonnenborgh is closed but the list was not read. OpenStreetMap says Tu-Fr plus Sunday with a Thursday-evening opening, which differs; price and Museumkaart not found. Zonnenburg 2."
+last_entry_min = 0
+daylight_only = false
+weather = "indoor"
+
+visit_min = 45
+visit_typical = 75
+price = "€"
+booking = "no"
+
+description = """A museum and observatory on an old city bastion, with a collection of astronomy and weather instruments and a telescope. The building sits on the rampart south-east of the centre."""
+priority = 3
+
+[provenance]
+sources = ["https://www.sonnenborgh.nl/"]
+hours_source = "https://www.sonnenborgh.nl/"
+checked = 2026-10-29
+drafted_by = "agent"
+status = "confirmed"
+estimates = ["visit_min", "visit_typical", "lat", "lon", "price"]
+status_reason = "venue hours 2026-10-29: from sonnenborgh.nl, not compared with OSM"

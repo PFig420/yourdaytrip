@@ -1,0 +1,37 @@
+id = "pannenkoekenhuis-de-schaapsbel-leiden"
+name = "Pannenkoekenhuis De Schaapsbel"
+kind = "food"
+category = "restaurant"
+tags = []
+municipality = "Leiden"
+lat = 52.162859
+lon = 4.485246
+osm = "node/493904372"
+website = "http://www.schaapsbel.nl"
+
+hours = "Mo,Su 12:00-21:00; Tu-Sa 11:00-21:00"
+hours_note = "Venue's own site could not be read on 2026-10-29: the site did not complete a TLS handshake (curl error 35), also on a second try. Hours are from OpenStreetMap only. Price band is a guess."
+last_entry_min = 0
+daylight_only = false
+weather = "indoor"
+
+visit_min = 45
+visit_typical = 75
+price = "€€"
+booking = "no"
+
+cuisine = ["pancakes", "dutch"]
+meals = ["lunch", "dinner", "snack", "drinks"]
+diet = ["gluten-free"]
+
+description = """A pancake house a few minutes from the station, serving lunch and dinner. The map entry says gluten-free pancakes are possible."""
+priority = 2
+
+[provenance]
+sources = ["https://www.openstreetmap.org/node/493904372", "http://www.schaapsbel.nl"]
+hours_source = "https://www.openstreetmap.org/node/493904372"
+checked = 2026-10-29
+drafted_by = "agent"
+status = "confirmed"
+estimates = ["visit_min", "visit_typical", "lat", "lon", "hours", "price"]
+status_reason = "provisional 2026-10-29: hours come from openstreetmap.org, not the venue's own site (schaapsbel.nl); confirmed unchecked until the trust mechanic"

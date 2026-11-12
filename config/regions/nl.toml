@@ -1,0 +1,35 @@
+# Region: the Netherlands (Leiden, Utrecht, Amersfoort from Amsterdam). NLPort.md, NL1-RegionsAndMotis.md.
+id = "nl"
+name = "The Netherlands"
+timezone = "Europe/Amsterdam"
+places_data = "places/data-nl"       # NL2
+places_config = "places/config-nl"   # NL2
+holidays = "nl"
+credits = [
+  "Timetable data: \"Dutch integrated real-time transit data\", Stichting OpenGeo (OVapi, gtfs.ovapi.nl). Not an official source of the transport operators.",
+]
+map = "engine_geometry"              # rides and walks use the geometry MOTIS returns with each journey
+
+[engine]
+kind = "motis"
+url = "http://127.0.0.1:8080"
+feed = "data/motis-nl/gtfs-nl.zip"
+data_dir = "data/motis-nl"
+
+[[origins]]
+id = "amsterdam-centraal"
+name = "Amsterdam Centraal"
+lat = 52.37889
+lon = 4.90059
+
+[[origins]]
+id = "amsterdam-zuid"
+name = "Amsterdam Zuid"
+lat = 52.33887
+lon = 4.87204
+
+[[origins]]
+id = "amsterdam-sloterdijk"
+name = "Amsterdam Sloterdijk"
+lat = 52.38899
+lon = 4.83745

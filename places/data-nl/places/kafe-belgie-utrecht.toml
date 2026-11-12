@@ -1,0 +1,36 @@
+id = "kafe-belgie-utrecht"
+name = "Kafé België"
+kind = "drink"
+category = "bar"
+tags = ["nightlife"]
+municipality = "Utrecht"
+lat = 52.089036
+lon = 5.121519
+osm = "node/26780765"
+website = "https://www.kafebelgie.nl"
+
+hours = "Mo-Th 13:00-02:00; Fr 13:00-03:00; Sa 12:00-03:00; Su 12:00-02:00"
+hours_note = "Hours checked on the venue's own site on 2026-10-29 (https://www.kafebelgie.nl/; saved page cache-nl/raw/kafe-belgie-utrecht__1.html); they match OpenStreetMap. Price band is a guess."
+last_entry_min = 0
+daylight_only = false
+weather = "indoor"
+
+visit_min = 30
+visit_typical = 60
+price = "€€"
+booking = "no"
+
+cuisine = ["beer"]
+meals = ["lunch", "dinner", "snack", "drinks"]
+
+description = """A beer pub near the Dom, open from the afternoon on weekdays and from noon at the weekend, until the early hours."""
+priority = 3
+
+[provenance]
+sources = ["https://www.openstreetmap.org/node/26780765", "https://www.kafebelgie.nl", "https://www.kafebelgie.nl/"]
+hours_source = "https://www.kafebelgie.nl/"
+checked = 2026-10-29
+drafted_by = "agent"
+status = "confirmed"
+estimates = ["visit_min", "visit_typical", "lat", "lon", "price"]
+status_reason = "auto 2026-10-29: hours on kafebelgie.nl match OpenStreetMap node/26780765 for the next 366 days"

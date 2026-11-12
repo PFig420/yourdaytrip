@@ -1,0 +1,35 @@
+id = "naturalis-leiden"
+name = "Naturalis Biodiversity Center"
+kind = "sight"
+category = "museum"
+tags = ["science", "nature", "family", "kids", "indoor", "rainy-day"]
+municipality = "Leiden"
+lat = 52.164915
+lon = 4.472888
+osm = "node/409096508"
+website = "https://www.naturalis.nl"
+
+hours = "Mo-Su 10:00-17:00; Apr 27 off; Dec 25 off"
+hours_note = "Also closed on two cleaning days a year; for 2026 these are 30 June and 1 September (2027 dates unknown, not encoded). Booking a time slot online is advised even with a Museumkaart. Entrance for pedestrians is Darwinweg 2. Last entry not published."
+last_entry_min = 0
+daylight_only = false
+weather = "indoor"
+
+visit_min = 90
+visit_typical = 180
+price = "€€€"
+ticket_eur = 18.0
+booking = "recommended"
+museumkaart = true
+
+description = """The national natural history museum, with dinosaur skeletons, a large collection of animals and a section on the history of life. It sits by the Leiden Bio Science Park, west of the station."""
+priority = 1
+
+[provenance]
+sources = ["https://www.naturalis.nl/en/museum/practical-info", "https://www.naturalis.nl/en"]
+hours_source = "https://www.naturalis.nl/en/museum/practical-info"
+checked = 2026-10-29
+drafted_by = "agent"
+status = "confirmed"
+estimates = ["visit_min", "visit_typical", "lat", "lon"]
+status_reason = "venue hours 2026-10-29: from naturalis.nl, not compared with OSM"

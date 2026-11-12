@@ -1,0 +1,33 @@
+id = "domkerk-utrecht"
+name = "Domkerk"
+kind = "sight"
+category = "church"
+tags = ["religious", "history", "architecture", "indoor"]
+municipality = "Utrecht"
+lat = 52.090862
+lon = 5.122454
+osm = "way/1159618262"
+website = "https://domkerk.nl"
+
+hours = "Apr-Oct Mo-Fr 10:00-17:00; Apr-Oct Sa 10:00-15:15; Apr-Oct Su 12:30-17:00; Nov-Mar Mo-Fr 11:00-16:00; Nov-Mar Sa 11:00-15:15; Nov-Mar Su 12:30-16:00"
+hours_note = "Open seven days a week with the seasonal hours above, except when the church is rented for events (see 'afwijkende openingstijden' on domkerk.nl). The page states no general entry fee; a one-hour guided tour is EUR 10 (adult). The same hours cover the DomCafe and shop. Entrance: Domplein; postal address Achter de Dom 1. Position is the OSM church way (Nominatim), not the entrance."
+last_entry_min = 0
+daylight_only = false
+weather = "indoor"
+
+visit_min = 25
+visit_typical = 45
+price = "free"
+booking = "no"
+
+description = """The Gothic cathedral-turned-church beside the Domtoren, with a large nave and a cloister garden behind it. Guided tours of an hour run daily; the church is closed to visitors when it is rented for an event."""
+priority = 1
+
+[provenance]
+sources = ["https://domkerk.nl/bezoek"]
+hours_source = "https://domkerk.nl/bezoek"
+checked = 2026-10-29
+drafted_by = "agent"
+status = "confirmed"
+estimates = ["visit_min", "visit_typical", "lat", "lon", "price"]
+status_reason = "venue hours 2026-10-29: from domkerk.nl, not compared with OSM"

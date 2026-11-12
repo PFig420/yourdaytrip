@@ -1,0 +1,36 @@
+id = "proeflokaal-1574-leiden"
+name = "Proeflokaal 1574"
+kind = "drink"
+category = "bar"
+tags = []
+municipality = "Leiden"
+lat = 52.160419
+lon = 4.488839
+osm = "node/1311141310"
+website = "https://proeflokaal1574.nl/"
+
+hours = "Mo 16:00-23:00; Tu,We 16:00-00:00; Th 12:00-00:00; Fr 12:00-01:00; Sa 11:00-01:00; Su 12:00-23:00"
+hours_note = "Hours checked on the venue's own site on 2026-10-29 (https://www.proeflokaal1574.nl/; saved page cache-nl/raw/proeflokaal-1574-leiden__1.html); they match OpenStreetMap. Price band is a guess."
+last_entry_min = 0
+daylight_only = false
+weather = "indoor"
+
+visit_min = 30
+visit_typical = 60
+price = "€€"
+booking = "no"
+
+cuisine = ["beer"]
+meals = ["lunch", "dinner", "snack", "drinks"]
+
+description = """A tasting house in the old centre, open from the afternoon on Monday and Tuesday and from late morning or noon on the other days."""
+priority = 3
+
+[provenance]
+sources = ["https://www.openstreetmap.org/node/1311141310", "https://proeflokaal1574.nl/", "https://www.proeflokaal1574.nl/"]
+hours_source = "https://www.proeflokaal1574.nl/"
+checked = 2026-10-29
+drafted_by = "agent"
+status = "confirmed"
+estimates = ["visit_min", "visit_typical", "lat", "lon", "price"]
+status_reason = "auto 2026-10-29: hours on proeflokaal1574.nl match OpenStreetMap node/1311141310 for the next 366 days"

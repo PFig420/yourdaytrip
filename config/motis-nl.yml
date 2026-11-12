@@ -1,0 +1,40 @@
+# MOTIS config for the Netherlands (NL1-RegionsAndMotis.md 2.4). tools/motis-nl.sh renders it into data/motis-nl/config.yml,
+# filling @FIRST_DAY@ (today) and @NUM_DAYS@. Paths are relative to data/motis-nl/. Started from spike/motis/nl/config.yml.
+osm: netherlands.osm.pbf
+timetable:
+  first_day: @FIRST_DAY@
+  num_days: @NUM_DAYS@
+  tb: false
+  railviz: true
+  with_shapes: true               # the map draws rides along MOTIS's geometry (NL1 3); measured in Decisions, engine/README.md
+  adjust_footpaths: true
+  merge_dupes_intra_src: false
+  merge_dupes_inter_src: false
+  link_stop_distance: 100
+  update_interval: 60
+  http_timeout: 30
+  canned_rt: false
+  incremental_rt_update: false
+  extend_missing_footpaths: false
+  max_footpath_length: 15
+  default_transfer_time: 2
+  max_matching_distance: 25.000000
+  preprocess_max_matching_distance: 250.000000
+  datasets:
+    gtfs-nl:
+      path: gtfs-nl.zip
+      extend_calendar: false
+      default_bikes_allowed: false
+      default_cars_allowed: false
+      default_reservation_not_required: true
+      clasz_reservation_not_required:
+        AIR: false
+        COACH: false
+        NIGHT: false
+        ODM: false
+        RIDESHARING: false
+elevators: false
+street_routing: true
+osr_footpath: false
+geocoding: false
+reverse_geocoding: false

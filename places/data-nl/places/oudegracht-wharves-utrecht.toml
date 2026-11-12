@@ -1,0 +1,38 @@
+id = "oudegracht-wharves-utrecht"
+name = "Oudegracht and its wharves"
+kind = "sight"
+category = "neighbourhood"
+tags = ["canals", "walk", "history", "architecture", "local-life", "free", "outdoor"]
+municipality = "Utrecht"
+lat = 52.091933
+lon = 5.118667
+osm = "node/387225152"
+
+hours = "24/7"
+hours_note = "Street route; hours are not published. The main point is the Winkel van Sinkel on the Oudegracht; the other point is Kasteel Oudaen, further along the canal. Description is general knowledge; no tourist page about the wharves was read. No own site to check on 2026-10-29: an outdoor place with no site of its own. Hours are from OpenStreetMap only."
+last_entry_min = 0
+daylight_only = true
+weather = "outdoor"
+
+visit_min = 20
+visit_typical = 60
+price = "free"
+booking = "no"
+
+description = """The old canal through the centre, with its two-level quays: the lower wharf cellars, now cafes and restaurants, sit beneath the street. A walk along the water joins the Dom side to the north-west of the centre."""
+priority = 1
+
+[provenance]
+sources = ["https://www.openstreetmap.org/node/387225152", "https://www.openstreetmap.org/node/415887735"]
+hours_source = "https://www.openstreetmap.org/node/387225152"
+checked = 2026-10-29
+drafted_by = "agent"
+status = "confirmed"
+estimates = ["visit_min", "visit_typical", "lat", "lon", "hours"]
+status_reason = "provisional 2026-10-29: hours come from openstreetmap.org, not the venue's own site (no website set); confirmed unchecked until the trust mechanic"
+
+[[points]]
+name = "Kasteel Oudaen on the Oudegracht"
+lat = 52.092749
+lon = 5.116644
+source = "OpenStreetMap node/415887735"

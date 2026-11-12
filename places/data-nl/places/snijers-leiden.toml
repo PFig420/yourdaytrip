@@ -1,0 +1,36 @@
+id = "snijers-leiden"
+name = "Snijers"
+kind = "food"
+category = "cafe"
+tags = []
+municipality = "Leiden"
+lat = 52.157237
+lon = 4.492449
+osm = "node/2774027714"
+website = "https://snijersleiden.nl/"
+
+hours = "Tu-Fr 08:30-17:30; Sa 07:30-17:00; Su 09:00-17:30"
+hours_note = "Not fully confirmed on the venue's own site on 2026-10-29 (https://snijersleiden.nl/; saved page cache-nl/raw/snijers-leiden__1.html). The home page footer (Tuesday to Friday 08:30-17:30, Saturday 07:30-17:00, Sunday 09:00-17:30, Monday closed) agrees with OpenStreetMap; the contact page (second fetch) says Tuesday, Thursday, Friday 08:00-17:30, Wednesday 07:30-17:30, Saturday 07:00-17:00, Sunday 10:00-17:00. The OpenStreetMap hours stay. OpenStreetMap hours: Tu-Fr 08:30-17:30; Sa 07:30-17:00; Su 09:00-17:30. Price band is a guess."
+last_entry_min = 0
+daylight_only = false
+weather = "indoor"
+
+visit_min = 45
+visit_typical = 75
+price = "€€"
+booking = "no"
+
+cuisine = ["cafe", "coffee"]
+meals = ["lunch", "snack", "drinks"]
+
+description = """A daytime cafe in the centre, closed on Mondays, open from early morning for breakfast and lunch."""
+priority = 3
+
+[provenance]
+sources = ["https://www.openstreetmap.org/node/2774027714", "https://snijersleiden.nl/"]
+hours_source = "https://www.openstreetmap.org/node/2774027714"
+checked = 2026-10-29
+drafted_by = "agent"
+status = "confirmed"
+estimates = ["visit_min", "visit_typical", "lat", "lon", "hours", "price"]
+status_reason = "provisional 2026-10-29: hours come from openstreetmap.org, not the venue's own site (snijersleiden.nl); confirmed unchecked until the trust mechanic"

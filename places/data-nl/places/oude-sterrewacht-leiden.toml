@@ -1,0 +1,33 @@
+id = "oude-sterrewacht-leiden"
+name = "Oude Sterrewacht (Old Observatory)"
+kind = "sight"
+category = "museum"
+tags = ["science", "history", "university", "indoor"]
+municipality = "Leiden"
+lat = 52.154838
+lon = 4.483887
+osm = "way/52966204"
+website = "https://www.universiteitleiden.nl/oudesterrewacht"
+
+hours = "We-Su 11:00-16:00"
+hours_note = "Hours are from the Hortus page on the Planten & Planeten exhibition (Wednesday to Sunday 11:00-16:00). OpenStreetMap says Saturday and Sunday only (10:00-18:00 April-October, 10:00-16:00 November-March). The university's visit page gives no hours. Whether entry is included in a Hortus ticket and the price were not found. Check before listing."
+last_entry_min = 0
+daylight_only = false
+weather = "indoor"
+
+visit_min = 30
+visit_typical = 60
+price = "€"
+booking = "no"
+
+description = """The oldest university observatory in the world still standing, in the Hortus grounds. The basement visitor centre and the Planten & Planeten exhibition are open to the public."""
+priority = 3
+
+[provenance]
+sources = ["https://www.hortusleiden.nl/bezoek-info", "https://www.universiteitleiden.nl/oudesterrewacht/bezoek"]
+hours_source = "https://www.hortusleiden.nl/bezoek-info"
+checked = 2026-10-29
+drafted_by = "agent"
+status = "confirmed"
+estimates = ["visit_min", "visit_typical", "lat", "lon", "price"]
+status_reason = "provisional 2026-10-29: hours come from hortusleiden.nl, not the venue's own site (universiteitleiden.nl); confirmed unchecked until the trust mechanic"

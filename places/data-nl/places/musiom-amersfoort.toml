@@ -1,0 +1,33 @@
+id = "musiom-amersfoort"
+name = "Musiom"
+kind = "sight"
+category = "museum"
+tags = ["art", "indoor", "rainy-day"]
+municipality = "Amersfoort"
+lat = 52.152317
+lon = 5.390600
+osm = "node/2638629748"
+website = "https://musiom.art/"
+
+hours = "Fr-Su 12:00-17:00"
+hours_note = "Hours from the museum's own page. Ticket prices were not on the page, so the price band is a guess. A visitor review says entry is free with a Museumkaart; that is not a source in the sense of the brief, so museumkaart is left unset. Stadsring 137."
+last_entry_min = 0
+daylight_only = false
+weather = "indoor"
+
+visit_min = 45
+visit_typical = 60
+price = "€€"
+booking = "no"
+
+description = """A museum of contemporary art at the edge of the historic centre, on the Stadsring. It is open Friday to Sunday afternoons."""
+priority = 3
+
+[provenance]
+sources = ["https://musiom.art/"]
+hours_source = "https://musiom.art/"
+checked = 2026-10-29
+drafted_by = "agent"
+status = "confirmed"
+estimates = ["visit_min", "visit_typical", "lat", "lon", "price"]
+status_reason = "auto 2026-10-29: hours on musiom.art match OpenStreetMap node/2638629748 for the next 366 days"

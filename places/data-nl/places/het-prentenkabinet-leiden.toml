@@ -1,0 +1,36 @@
+id = "het-prentenkabinet-leiden"
+name = "Het Prentenkabinet"
+kind = "food"
+category = "restaurant"
+tags = []
+municipality = "Leiden"
+lat = 52.157254
+lon = 4.487638
+osm = "node/297036182"
+website = "https://www.prentenkabinet.nl/"
+
+hours = "Mo-We 17:00-23:30; Th-Sa 12:30-15:30,17:00-23:30"
+hours_note = "Hours from the venue's own site on 2026-10-29 (https://www.prentenkabinet.nl/; saved page cache-nl/raw/het-prentenkabinet-leiden__1.html): Mo-We 17:00-23:30; Th-Sa 12:30-15:30,17:00-23:30. OpenStreetMap had: Mo-We 17:00-23:00; Th-Sa 12:30-14:30,17:00-23:00. The own-site value is used. Lunch Thursday to Saturday 12:30-15:30 (walk-in until 14:30); dinner Monday to Saturday 17:00-23:30 (arrivals until 20:30). Sunday is not listed. Price band is a guess."
+last_entry_min = 0
+daylight_only = false
+weather = "indoor"
+
+visit_min = 45
+visit_typical = 75
+price = "€€€"
+booking = "no"
+
+cuisine = []
+meals = ["lunch", "dinner", "drinks"]
+
+description = """A restaurant near the Pieterskerk, open for dinner every day and for a short lunch from Thursday to Saturday."""
+priority = 3
+
+[provenance]
+sources = ["https://www.openstreetmap.org/node/297036182", "https://www.prentenkabinet.nl/"]
+hours_source = "https://www.prentenkabinet.nl/"
+checked = 2026-10-29
+drafted_by = "agent"
+status = "confirmed"
+estimates = ["visit_min", "visit_typical", "lat", "lon", "price"]
+status_reason = "venue hours 2026-10-29: from prentenkabinet.nl, not compared with OSM"

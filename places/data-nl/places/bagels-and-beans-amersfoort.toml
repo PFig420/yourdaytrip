@@ -1,0 +1,37 @@
+id = "bagels-and-beans-amersfoort"
+name = "Bagels & Beans Amersfoort"
+kind = "food"
+category = "cafe"
+tags = []
+municipality = "Amersfoort"
+lat = 52.153064
+lon = 5.386695
+osm = "node/2672774242"
+website = "https://www.bagelsbeans.nl/vestigingen/amersfoort-arnhemsestraat/"
+
+hours = "Mo-Fr 08:30-17:30; Sa,Su 10:00-17:00"
+hours_note = "Hours from the venue's own site on 2026-10-29 (https://www.bagelsbeans.nl/vestigingen/amersfoort-arnhemsestraat/; saved page cache-nl/raw/bagels-and-beans-amersfoort__1.html): Mo-Fr 08:30-17:30; Sa,Su 10:00-17:00. OpenStreetMap had: Mo-Tu 08:30-17:30; We-Fr 08:00-16:00; Sa 09:00-16:00; Su 10:00-17:00. The own-site value is used. Price band is a guess."
+last_entry_min = 0
+daylight_only = false
+weather = "indoor"
+
+visit_min = 45
+visit_typical = 75
+price = "€"
+booking = "no"
+
+cuisine = ["cafe", "coffee", "vegetarian-friendly", "vegan-friendly"]
+meals = ["lunch", "snack", "drinks"]
+diet = ["vegetarian", "vegan"]
+
+description = """A bagel and coffee shop on the Arnhemsestraat, a short walk from the station. The map entry lists vegetarian and vegan options."""
+priority = 3
+
+[provenance]
+sources = ["https://www.openstreetmap.org/node/2672774242", "https://www.bagelsbeans.nl/vestigingen/amersfoort-arnhemsestraat/"]
+hours_source = "https://www.bagelsbeans.nl/vestigingen/amersfoort-arnhemsestraat/"
+checked = 2026-10-29
+drafted_by = "agent"
+status = "confirmed"
+estimates = ["visit_min", "visit_typical", "lat", "lon", "price"]
+status_reason = "venue hours 2026-10-29: from bagelsbeans.nl, not compared with OSM"

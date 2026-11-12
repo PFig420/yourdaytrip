@@ -1,0 +1,35 @@
+id = "canal-cruise-leiden"
+name = "Leiden canal cruise"
+kind = "activity"
+category = "activity"
+tags = ["boat", "canals", "history", "romantic", "outdoor", "family"]
+municipality = "Leiden"
+lat = 52.160952
+lon = 4.500218
+osm = "node/5626323382"
+website = "https://www.rederijrembrandt.nl"
+
+hours = "Mar-Oct 10:30-17:00"
+hours_note = "Departure times and the 13.50 adult price come from resellers (Ticketbar, Tiqets, Satoorday, Pelago); the operator's site (Rederij Rembrandt) could not be read. Some sources say winter cruises run Tuesday to Sunday; that is not encoded. Several operators dock at the Beestenmarkt and the Rapenburg; check the exact boat and the weather."
+entry_times = "Mar-Oct 10:30,11:30,13:00,14:00,15:00,16:00"
+last_entry_min = 0
+daylight_only = false
+weather = "outdoor"
+
+visit_min = 60
+visit_typical = 60
+price = "€€"
+ticket_eur = 13.5
+booking = "recommended"
+
+description = """A one-hour boat trip through the canals of the old town, with an audio guide, leaving from the Blauwpoortshaven by the Beestenmarkt. It runs in the open season, March to October."""
+priority = 2
+
+[provenance]
+sources = ["https://southholland.ticketbar.eu/en/leiden/leiden-canal-cruise-", "https://www.tiqets.com/en/leiden-attractions-c74942/tickets-for-canal-cruise-leiden-p975499/", "https://www.rederijrembrandt.nl"]
+hours_source = "https://southholland.ticketbar.eu/en/leiden/leiden-canal-cruise-"
+checked = 2026-10-29
+drafted_by = "agent"
+status = "confirmed"
+estimates = ["visit_min", "visit_typical", "lat", "lon", "hours", "entry_times", "ticket_eur", "price"]
+status_reason = "provisional 2026-10-29: hours come from southholland.ticketbar.eu, not the venue's own site (rederijrembrandt.nl); confirmed unchecked until the trust mechanic"

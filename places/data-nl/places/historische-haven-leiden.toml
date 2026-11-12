@@ -1,0 +1,32 @@
+id = "historische-haven-leiden"
+name = "Historische Haven (historic harbour)"
+kind = "sight"
+category = "neighbourhood"
+tags = ["canals", "boat", "walk", "free", "outdoor", "local-life"]
+municipality = "Leiden"
+lat = 52.161313
+lon = 4.483874
+osm = "way/598059887"
+
+hours = "24/7"
+hours_note = "Open-air harbour; hours are not published. Description is from the map entry and the neighbouring sites; no visitor page for the harbour itself was read. No own site to check on 2026-10-29: an outdoor place with no site of its own. Hours are from OpenStreetMap only."
+last_entry_min = 0
+daylight_only = true
+weather = "outdoor"
+
+visit_min = 15
+visit_typical = 30
+price = "free"
+booking = "no"
+
+description = """A quay lined with historic ships and floating cafés in the west of the old centre, close to Molenmuseum De Valk and the Wereldmuseum. It is a short stroll from the Rapenburg."""
+priority = 3
+
+[provenance]
+sources = ["https://www.openstreetmap.org/way/598059887"]
+hours_source = "https://www.openstreetmap.org/way/598059887"
+checked = 2026-10-29
+drafted_by = "agent"
+status = "confirmed"
+estimates = ["visit_min", "visit_typical", "lat", "lon", "hours"]
+status_reason = "provisional 2026-10-29: hours come from openstreetmap.org, not the venue's own site (no website set); confirmed unchecked until the trust mechanic"

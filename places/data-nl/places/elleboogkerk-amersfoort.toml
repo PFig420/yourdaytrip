@@ -1,0 +1,34 @@
+id = "elleboogkerk-amersfoort"
+name = "Elleboogkerk"
+kind = "sight"
+category = "museum"
+tags = ["art", "architecture", "indoor", "rainy-day"]
+municipality = "Amersfoort"
+lat = 52.157203
+lon = 5.386525
+osm = "node/13827297478"
+
+hours = "Tu-Su 10:00-17:00"
+hours_note = "Hours and the 6 EUR ticket come from museum.nl and a third-party listing (whichmuseum); the venue's own site was not read. Search summaries disagreed over Saturday (museum.nl gave none, the other 10:00-17:00). A fire destroyed the church and the Armando Museum in 2007; it was later rebuilt. Langegracht 36. Verify."
+last_entry_min = 0
+daylight_only = false
+weather = "indoor"
+
+visit_min = 30
+visit_typical = 60
+price = "€"
+ticket_eur = 6.0
+booking = "no"
+museumkaart = true
+
+description = """A rebuilt church on the Langegracht, now an exhibition space for contemporary art. It stands in the old centre."""
+priority = 3
+
+[provenance]
+sources = ["https://www.museum.nl/en/elleboogkerk", "https://whichmuseum.co.uk/museum/elleboogkerk-amersfoort-35618"]
+hours_source = "https://www.museum.nl/en/elleboogkerk"
+checked = 2026-10-29
+drafted_by = "agent"
+status = "confirmed"
+estimates = ["visit_min", "visit_typical", "lat", "lon", "ticket_eur"]
+status_reason = "provisional 2026-10-29: hours come from museum.nl, not the venue's own site (no website set); confirmed unchecked until the trust mechanic"

@@ -1,0 +1,37 @@
+id = "cafe-elize-utrecht"
+name = "Café Elize bij 't Plein"
+kind = "food"
+category = "cafe"
+tags = []
+municipality = "Utrecht"
+lat = 52.089114
+lon = 5.118037
+osm = "node/873969233"
+website = "https://elize.cafe/"
+
+hours = "Mo-Th 08:00-17:00; Fr,Sa 08:00-18:00; Su 09:00-17:00"
+hours_note = "Hours from the venue's own site on 2026-10-29 (https://elize.cafe/contact; saved page cache-nl/raw/cafe-elize-utrecht__2.html): Mo-Th 08:00-17:00; Fr,Sa 08:00-18:00; Su 09:00-17:00. OpenStreetMap had: Mo-Sa 08:00-17:00; Su 09:00-17:00. The own-site value is used. The 'bij 't Plein' (Mariaplaats 44) hours on the contact page. The home page's structured data says something else (Monday to Thursday 08:00-19:00); the visible table was used. Price band is a guess."
+last_entry_min = 0
+daylight_only = false
+weather = "indoor"
+
+visit_min = 45
+visit_typical = 75
+price = "€€"
+booking = "no"
+
+cuisine = ["cafe", "coffee"]
+meals = ["lunch", "snack", "drinks"]
+diet = ["vegetarian"]
+
+description = """A cafe for breakfast and lunch near the Mariaplaats. The map entry says vegetarian dishes are served."""
+priority = 3
+
+[provenance]
+sources = ["https://www.openstreetmap.org/node/873969233", "https://elize.cafe/", "https://elize.cafe/contact"]
+hours_source = "https://elize.cafe/contact"
+checked = 2026-10-29
+drafted_by = "agent"
+status = "confirmed"
+estimates = ["visit_min", "visit_typical", "lat", "lon", "price"]
+status_reason = "venue hours 2026-10-29: from elize.cafe, not compared with OSM"

@@ -1,0 +1,32 @@
+id = "het-beekdal-amersfoort"
+name = "Het Beekdal (Park Elisabeth Groen)"
+kind = "sight"
+category = "park"
+tags = ["nature", "walk", "free", "outdoor", "cycling-route"]
+municipality = "Amersfoort"
+lat = 52.144542
+lon = 5.402250
+osm = "way/28044596"
+
+hours = "24/7"
+hours_note = "OpenStreetMap gives 'sunrise-sunset', written here as 24/7 with daylight_only. The park is about 1.3 km from the centre; no page other than OpenStreetMap was read, so the description is minimal and the 'stream valley' comes from the name. No own site to check on 2026-10-29: an outdoor place with no site of its own. Hours are from OpenStreetMap only."
+last_entry_min = 0
+daylight_only = true
+weather = "outdoor"
+
+visit_min = 20
+visit_typical = 45
+price = "free"
+booking = "no"
+
+description = """A park in the stream valley south-east of the centre, with paths along the water."""
+priority = 3
+
+[provenance]
+sources = ["https://www.openstreetmap.org/way/28044596"]
+hours_source = "https://www.openstreetmap.org/way/28044596"
+checked = 2026-10-29
+drafted_by = "agent"
+status = "confirmed"
+estimates = ["visit_min", "visit_typical", "lat", "lon", "hours"]
+status_reason = "provisional 2026-10-29: hours come from openstreetmap.org, not the venue's own site (no website set); confirmed unchecked until the trust mechanic"

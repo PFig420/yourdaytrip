@@ -1,0 +1,32 @@
+id = "katwijk-aan-zee-strand"
+name = "Katwijk aan Zee beach"
+kind = "sight"
+category = "beach"
+tags = ["beach", "nature", "walk", "family", "free", "outdoor", "cycling-route"]
+municipality = "Katwijk"
+lat = 52.200900
+lon = 4.397600
+
+hours = "24/7"
+hours_note = "Open beach. Position is at the boulevard, not surveyed. Bus links change; Wikipedia lists lines 31 and the Q-liners 430/431 with stops on the Boulevard. Chosen as the Leiden-plus-beach pairing."
+last_entry_min = 0
+daylight_only = true
+weather = "outdoor"
+
+visit_min = 60
+visit_typical = 180
+price = "free"
+booking = "no"
+max_walk_m = 1500
+
+description = """The wide sandy North Sea beach of Katwijk with a boulevard behind it. A half-day pairing with Leiden, reached by bus from Leiden Centraal."""
+priority = 2
+
+[provenance]
+sources = ["https://en.wikipedia.org/wiki/Katwijk"]
+hours_source = "https://en.wikipedia.org/wiki/Katwijk"
+checked = 2026-10-29
+drafted_by = "agent"
+status = "confirmed"
+estimates = ["visit_min", "visit_typical", "lat", "lon", "hours"]
+status_reason = "provisional 2026-10-29: hours come from en.wikipedia.org, not the venue's own site (no website set); confirmed unchecked until the trust mechanic"

@@ -1,0 +1,31 @@
+id = "hooglandse-kerk-leiden"
+name = "Hooglandse Kerk"
+kind = "sight"
+category = "church"
+tags = ["religious", "history", "architecture", "indoor"]
+municipality = "Leiden"
+lat = 52.158200
+lon = 4.493500
+website = "https://www.hooglandsekerk.com"
+
+hours = ""
+hours_note = "No hours: no official schedule was found. Third-party listings disagree (Mon-Fri 9:00-17:00 or seasonal). Visit Leiden gives the church's site, hooglandsekerk.com, phone 071 514 96 36. Entry reported as usually free. Address Nieuwstraat 20."
+last_entry_min = 0
+daylight_only = false
+weather = "indoor"
+
+visit_min = 15
+visit_typical = 30
+price = "free"
+booking = "no"
+
+description = """A medieval parish church in the centre, begun as a wooden chapel in 1314 and rebuilt in stone. The interior has large windows and an organ from 1565."""
+priority = 3
+
+[provenance]
+sources = ["https://www.visitleiden.nl/en/locations/2717894880/hooglandse-kerk-1"]
+hours_source = ""
+checked = 2026-10-29
+drafted_by = "agent"
+status = "draft"
+estimates = ["visit_min", "visit_typical", "lat", "lon", "price"]

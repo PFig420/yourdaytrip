@@ -1,0 +1,36 @@
+id = "brownies-and-downies-leiden"
+name = "Brownies&downieS"
+kind = "food"
+category = "cafe"
+tags = []
+municipality = "Leiden"
+lat = 52.159777
+lon = 4.489757
+osm = "node/2774026842"
+website = "https://www.browniesanddownies.nl/leiden"
+
+hours = "Mo 11:00-17:00; Tu-Fr 09:30-17:00; Sa 09:00-17:00"
+hours_note = "Hours from the venue's own site on 2026-10-29 (https://www.browniesanddownies.nl/leiden; saved page cache-nl/raw/brownies-and-downies-leiden__1.html): Mo 11:00-17:00; Tu-Fr 09:30-17:00; Sa 09:00-17:00. OpenStreetMap had: Mo-Th 09:30-17:30; Fr-Su 09:30-18:30. The own-site value is used. Sunday closed. The page is a table of day names followed by hours, paired in order. Price band is a guess."
+last_entry_min = 0
+daylight_only = false
+weather = "indoor"
+
+visit_min = 45
+visit_typical = 75
+price = "€"
+booking = "no"
+
+cuisine = ["cafe"]
+meals = ["lunch", "dinner", "snack", "drinks"]
+
+description = """A sandwich and cake place in the old centre, serving breakfast and lunch rather than dinner. It closes by late afternoon."""
+priority = 2
+
+[provenance]
+sources = ["https://www.openstreetmap.org/node/2774026842", "https://www.browniesanddownies.nl/leiden"]
+hours_source = "https://www.browniesanddownies.nl/leiden"
+checked = 2026-10-29
+drafted_by = "agent"
+status = "confirmed"
+estimates = ["visit_min", "visit_typical", "lat", "lon", "price"]
+status_reason = "venue hours 2026-10-29: from browniesanddownies.nl, not compared with OSM"

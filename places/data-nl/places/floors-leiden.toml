@@ -1,0 +1,37 @@
+id = "floors-leiden"
+name = "Floor's"
+kind = "food"
+category = "cafe"
+tags = []
+municipality = "Leiden"
+lat = 52.155014
+lon = 4.489073
+osm = "node/2774029461"
+website = "https://floorsfood.nl/"
+
+hours = "Tu-Fr 08:30-16:00; Sa 08:30-17:00; Su 09:30-16:00"
+hours_note = "Hours checked on the venue's own site on 2026-10-29 (https://floorsfood.nl/contact/; saved page cache-nl/raw/floors-leiden__2.html); they match OpenStreetMap. The kitchen closes 45 minutes earlier. Price band is a guess."
+last_entry_min = 0
+daylight_only = false
+weather = "indoor"
+
+visit_min = 45
+visit_typical = 75
+price = "€€"
+booking = "no"
+
+cuisine = ["cafe", "vegetarian-friendly", "vegan-friendly"]
+meals = ["lunch", "snack", "drinks"]
+diet = ["vegetarian", "vegan", "gluten-free"]
+
+description = """A breakfast and lunch cafe in the south of the centre. The map entry says the food is vegetarian and vegan and gluten-free."""
+priority = 2
+
+[provenance]
+sources = ["https://www.openstreetmap.org/node/2774029461", "https://floorsfood.nl/", "https://floorsfood.nl/contact/"]
+hours_source = "https://floorsfood.nl/contact/"
+checked = 2026-10-29
+drafted_by = "agent"
+status = "confirmed"
+estimates = ["visit_min", "visit_typical", "lat", "lon", "price"]
+status_reason = "auto 2026-10-29: hours on floorsfood.nl match OpenStreetMap node/2774029461 for the next 366 days"

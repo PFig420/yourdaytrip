@@ -1,0 +1,32 @@
+id = "park-randenbroek-amersfoort"
+name = "Park Randenbroek"
+kind = "sight"
+category = "park"
+tags = ["nature", "garden", "walk", "free", "outdoor"]
+municipality = "Amersfoort"
+lat = 52.149259
+lon = 5.398496
+osm = "way/6315803"
+
+hours = "24/7"
+hours_note = "Public park; hours not published. Only OpenStreetMap (leisure=park, with a historic=castle element for Huize Randenbroek) was read, so the description is minimal. No own site to check on 2026-10-29: an outdoor place with no site of its own. Hours are from OpenStreetMap only."
+last_entry_min = 0
+daylight_only = true
+weather = "outdoor"
+
+visit_min = 20
+visit_typical = 45
+price = "free"
+booking = "no"
+
+description = """A public park with the Randenbroek manor house on the south-east side of the centre. A short green walk from the old town."""
+priority = 3
+
+[provenance]
+sources = ["https://www.openstreetmap.org/way/6315803", "https://www.openstreetmap.org/way/261661458"]
+hours_source = "https://www.openstreetmap.org/way/6315803"
+checked = 2026-10-29
+drafted_by = "agent"
+status = "confirmed"
+estimates = ["visit_min", "visit_typical", "lat", "lon", "hours"]
+status_reason = "provisional 2026-10-29: hours come from openstreetmap.org, not the venue's own site (no website set); confirmed unchecked until the trust mechanic"

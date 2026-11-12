@@ -1,0 +1,37 @@
+id = "broodnodig-utrecht"
+name = "Broodnodig"
+kind = "food"
+category = "cafe"
+tags = []
+municipality = "Utrecht"
+lat = 52.089479
+lon = 5.118128
+osm = "node/874402066"
+website = "https://www.broodnodig.eu/"
+
+hours = "Mo-Fr 08:00-17:00; Sa-Su 09:00-17:00"
+hours_note = "Hours checked on the venue's own site on 2026-10-29 (https://www.broodnodig.eu/; saved page cache-nl/raw/broodnodig-utrecht__1.html); they match OpenStreetMap. The Mariaplaats 49 location; the page's other location (Paardenveld, bakery) has other hours. Price band is a guess."
+last_entry_min = 0
+daylight_only = false
+weather = "indoor"
+
+visit_min = 45
+visit_typical = 75
+price = "€"
+booking = "no"
+
+cuisine = ["cafe", "bakery"]
+meals = ["lunch", "snack", "drinks"]
+diet = ["vegetarian"]
+
+description = """A lunchroom for sandwiches and bread near the Mariaplaats, open from the morning to late afternoon every day."""
+priority = 3
+
+[provenance]
+sources = ["https://www.openstreetmap.org/node/874402066", "https://www.broodnodig.eu/"]
+hours_source = "https://www.broodnodig.eu/"
+checked = 2026-10-29
+drafted_by = "agent"
+status = "confirmed"
+estimates = ["visit_min", "visit_typical", "lat", "lon", "price"]
+status_reason = "auto 2026-10-29: hours on broodnodig.eu match OpenStreetMap node/874402066 for the next 366 days"

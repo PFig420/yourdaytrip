@@ -1,0 +1,36 @@
+id = "grand-cafe-de-kromme-amersfoort"
+name = "Grand Café de Kromme"
+kind = "food"
+category = "cafe"
+tags = []
+municipality = "Amersfoort"
+lat = 52.156654
+lon = 5.387973
+osm = "node/2672775781"
+website = "https://www.grandcafedekromme.nl/"
+
+hours = "Mo-Su 12:00-23:30"
+hours_note = "Venue's own site could not be read on 2026-10-29: the page has no hours in its HTML (the site loads them by script). Hours are from OpenStreetMap only. Price band is a guess."
+last_entry_min = 0
+daylight_only = false
+weather = "indoor"
+
+visit_min = 45
+visit_typical = 75
+price = "€€"
+booking = "no"
+
+cuisine = ["international"]
+meals = ["lunch", "dinner", "snack", "drinks"]
+
+description = """A grand cafe in the old centre, open from noon to late evening every day."""
+priority = 3
+
+[provenance]
+sources = ["https://www.openstreetmap.org/node/2672775781", "https://www.grandcafedekromme.nl/"]
+hours_source = "https://www.openstreetmap.org/node/2672775781"
+checked = 2026-10-29
+drafted_by = "agent"
+status = "confirmed"
+estimates = ["visit_min", "visit_typical", "lat", "lon", "hours", "price"]
+status_reason = "provisional 2026-10-29: hours come from openstreetmap.org, not the venue's own site (grandcafedekromme.nl); confirmed unchecked until the trust mechanic"

@@ -1,0 +1,32 @@
+id = "de-waag-leiden"
+name = "De Waag (Weighhouse)"
+kind = "sight"
+category = "architecture"
+tags = ["architecture", "golden-age", "history", "free", "outdoor"]
+municipality = "Leiden"
+lat = 52.159244
+lon = 4.490303
+osm = "way/272492462"
+
+hours = "24/7"
+hours_note = "Exterior only. Aalmarkt 21. Date and architect are from Dutch Wikipedia. No own site to check on 2026-10-29: an outdoor place with no site of its own. Hours are from OpenStreetMap only."
+last_entry_min = 0
+daylight_only = true
+weather = "outdoor"
+
+visit_min = 10
+visit_typical = 15
+price = "free"
+booking = "no"
+
+description = """The seventeenth-century weighhouse on the Aalmarkt, designed by Pieter Post. It replaced a wooden weighhouse of 1455 and now holds a restaurant, so it is best seen from the outside."""
+priority = 3
+
+[provenance]
+sources = ["https://nl.wikipedia.org/wiki/Waag_(Leiden)"]
+hours_source = "https://www.openstreetmap.org/way/272492462"
+checked = 2026-10-29
+drafted_by = "agent"
+status = "confirmed"
+estimates = ["visit_min", "visit_typical", "lat", "lon", "hours"]
+status_reason = "provisional 2026-10-29: hours come from openstreetmap.org, not the venue's own site (no website set); confirmed unchecked until the trust mechanic"

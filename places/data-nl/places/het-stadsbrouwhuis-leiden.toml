@@ -1,0 +1,36 @@
+id = "het-stadsbrouwhuis-leiden"
+name = "Het Stadsbrouwhuis"
+kind = "drink"
+category = "bar"
+tags = []
+municipality = "Leiden"
+lat = 52.160074
+lon = 4.488723
+osm = "node/2774026430"
+website = "https://stadsbrouwhuis.nl"
+
+hours = "Mo-We 15:00-24:00; Th,Fr 15:00-01:00; Sa 12:00-01:00; Su 12:00-24:00"
+hours_note = "Hours from the venue's own site on 2026-10-29 (https://www.stadsbrouwhuis.nl/; saved page cache-nl/raw/het-stadsbrouwhuis-leiden__1.html): Mo-We 15:00-24:00; Th,Fr 15:00-01:00; Sa 12:00-01:00; Su 12:00-24:00. OpenStreetMap had: Mo-Th 15:00-00:00; Fr 15:00-01:00; Sa 12:00-01:00; Su 12:00-22:00. The own-site value is used. The page's structured data says something else (Monday 14:00-22:00, Saturday 15:00-01:00, Sunday 14:00-22:00); the visible table was used. Price band is a guess."
+last_entry_min = 0
+daylight_only = false
+weather = "indoor"
+
+visit_min = 30
+visit_typical = 60
+price = "€€"
+booking = "no"
+
+cuisine = ["beer"]
+meals = ["lunch", "dinner", "snack", "drinks"]
+
+description = """A pub on the Aalmarkt with a large beer list, open from the afternoon on weekdays and from noon at the weekend."""
+priority = 2
+
+[provenance]
+sources = ["https://www.openstreetmap.org/node/2774026430", "https://stadsbrouwhuis.nl", "https://www.stadsbrouwhuis.nl/"]
+hours_source = "https://www.stadsbrouwhuis.nl/"
+checked = 2026-10-29
+drafted_by = "agent"
+status = "confirmed"
+estimates = ["visit_min", "visit_typical", "lat", "lon", "price"]
+status_reason = "venue hours 2026-10-29: from stadsbrouwhuis.nl, not compared with OSM"

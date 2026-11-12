@@ -1,0 +1,44 @@
+id = "muurhuizen-walk-amersfoort"
+name = "Muurhuizen walk"
+kind = "sight"
+category = "neighbourhood"
+tags = ["history", "architecture", "walk", "free", "outdoor"]
+municipality = "Amersfoort"
+lat = 52.155762
+lon = 5.392541
+osm = "way/79253478"
+
+hours = "24/7"
+hours_note = "Street route. The main point is a Muurhuizen street way from Nominatim; the other points are the Kamperbinnenpoort and the Monnikendam gates. The Wikipedia page for the Muurhuizen could not be fetched, so the 'best-kept' wording rests on the Kamperbinnenpoort article, which says the wall's structure is still largely visible in the Muurhuizen. No own site to check on 2026-10-29: an outdoor place with no site of its own. Hours are from OpenStreetMap only."
+last_entry_min = 0
+daylight_only = true
+weather = "outdoor"
+
+visit_min = 15
+visit_typical = 30
+price = "free"
+booking = "no"
+
+description = """A walk along the Muurhuizen, houses built into the first city wall, between the Kamperbinnenpoort and the Monnikendam. It is one of the best-kept stretches of the old fortifications."""
+priority = 2
+
+[provenance]
+sources = ["https://nl.wikipedia.org/wiki/Kamperbinnenpoort", "https://nominatim.openstreetmap.org/ui/details.html?osmtype=W&osmid=79253478"]
+hours_source = "https://www.openstreetmap.org/way/79253478"
+checked = 2026-10-29
+drafted_by = "agent"
+status = "confirmed"
+estimates = ["visit_min", "visit_typical", "lat", "lon", "hours"]
+status_reason = "provisional 2026-10-29: hours come from openstreetmap.org, not the venue's own site (no website set); confirmed unchecked until the trust mechanic"
+
+[[points]]
+name = "Kamperbinnenpoort end"
+lat = 52.157156
+lon = 5.392934
+source = "OpenStreetMap way/261680008"
+
+[[points]]
+name = "Monnikendam end"
+lat = 52.153700
+lon = 5.392496
+source = "OpenStreetMap way/133349587"

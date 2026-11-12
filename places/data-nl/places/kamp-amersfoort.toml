@@ -1,0 +1,35 @@
+id = "kamp-amersfoort"
+name = "Nationaal Monument Kamp Amersfoort"
+kind = "sight"
+category = "museum"
+tags = ["war-history", "history", "outdoor"]
+municipality = "Leusden"
+lat = 52.132332
+lon = 5.365310
+osm = "node/2708633320"
+website = "https://www.kampamersfoort.nl"
+
+hours = "Tu-Su 10:30-17:00; Jan 01 off; Apr 27 off; Dec 24-Dec 25 off; Dec 31 off"
+hours_note = "Tuesday to Sunday 10:30-17:00, closed Mondays. The page lists 2026 closing days: 19 April (Remembrance), 27 April, 24, 25 and 31 December, 1 January; it opens at 11:00 on Easter, Ascension and Whit days and at 10:00 on 4 and 5 May (not encoded). The page says 'Museum Pass: free', taken here to be the Museumkaart. About 4 km from the centre, at Loes van Overeemlaan 19 (3832 RZ Leusden), reachable by bus; not near a station. The municipality is Leusden: kept as a clear pairing with Amersfoort."
+last_entry_min = 0
+daylight_only = false
+weather = "mixed"
+
+visit_min = 90
+visit_typical = 150
+price = "€€€"
+ticket_eur = 14.0
+booking = "no"
+museumkaart = true
+
+description = """The memorial and museum at the site of the Second World War police transit camp, in Leusden just south of Amersfoort. A guided outdoor walk in Dutch is included with the ticket."""
+priority = 2
+
+[provenance]
+sources = ["https://www.kampamersfoort.nl/en/"]
+hours_source = "https://www.kampamersfoort.nl/en/"
+checked = 2026-10-29
+drafted_by = "agent"
+status = "confirmed"
+estimates = ["visit_min", "visit_typical", "lat", "lon", "museumkaart"]
+status_reason = "venue hours 2026-10-29: from kampamersfoort.nl, not compared with OSM"

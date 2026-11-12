@@ -1,0 +1,36 @@
+id = "sea-salt-saloon-utrecht"
+name = "Sea Salt Saloon"
+kind = "food"
+category = "restaurant"
+tags = []
+municipality = "Utrecht"
+lat = 52.089832
+lon = 5.121492
+osm = "node/874376111"
+website = "https://seasaltsaloon.nl"
+
+hours = "Mo 17:00-00:00; Tu-Su 12:00-00:00"
+hours_note = "Not fully confirmed on the venue's own site on 2026-10-29 (https://seasaltsaloon.nl/; saved page cache-nl/raw/sea-salt-saloon-utrecht__1.html). The page gives only opening times, which agree (Monday from 17:00, Tuesday to Sunday from 12:00); it gives no closing time. The OpenStreetMap closing time stays. OpenStreetMap hours: Mo 17:00-00:00; Tu-Su 12:00-00:00. Price band is a guess."
+last_entry_min = 0
+daylight_only = false
+weather = "indoor"
+
+visit_min = 45
+visit_typical = 75
+price = "€€€"
+booking = "no"
+
+cuisine = ["seafood"]
+meals = ["lunch", "dinner", "snack", "drinks"]
+
+description = """A fish restaurant near the Dom, open for dinner on Mondays and from noon on other days."""
+priority = 3
+
+[provenance]
+sources = ["https://www.openstreetmap.org/node/874376111", "https://seasaltsaloon.nl"]
+hours_source = "https://www.openstreetmap.org/node/874376111"
+checked = 2026-10-29
+drafted_by = "agent"
+status = "confirmed"
+estimates = ["visit_min", "visit_typical", "lat", "lon", "hours", "price"]
+status_reason = "provisional 2026-10-29: hours come from openstreetmap.org, not the venue's own site (seasaltsaloon.nl); confirmed unchecked until the trust mechanic"

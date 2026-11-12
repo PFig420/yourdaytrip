@@ -1,0 +1,32 @@
+id = "canal-cruise-utrecht"
+name = "Utrecht canal cruise"
+kind = "activity"
+category = "activity"
+tags = ["boat", "canals", "history", "romantic", "outdoor"]
+municipality = "Utrecht"
+lat = 52.087834
+lon = 5.121493
+osm = "node/5574761622"
+website = "https://www.utrechtsloep.nl/"
+
+hours = ""
+hours_note = "No hours: no current timetable was found. An older third-party listing says departures every hour from 11:00 to 17:00, adults 10.50; resellers show higher prices and 1.5-hour tours. Rederij Schuttevaer boards at Oudegracht 85 by the Viebrug. Check the operator's site before listing. Position is an OpenStreetMap point for Utrecht Sloep Rondvaart, not the Schuttevaer pier."
+last_entry_min = 0
+daylight_only = false
+weather = "outdoor"
+
+visit_min = 60
+visit_typical = 60
+price = "€€"
+booking = "recommended"
+
+description = """A guided boat trip along the Oudegracht and the outer canals, with commentary. Tours leave from the Oudegracht near the Viebrug."""
+priority = 3
+
+[provenance]
+sources = ["https://travel.sygic.com/en/poi/utrecht-canal-tours-poi:5900"]
+hours_source = ""
+checked = 2026-10-29
+drafted_by = "agent"
+status = "draft"
+estimates = ["visit_min", "visit_typical", "lat", "lon", "price"]

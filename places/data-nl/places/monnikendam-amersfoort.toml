@@ -1,0 +1,32 @@
+id = "monnikendam-amersfoort"
+name = "Monnikendam"
+kind = "sight"
+category = "monument"
+tags = ["history", "architecture", "canals", "free", "outdoor"]
+municipality = "Amersfoort"
+lat = 52.153700
+lon = 5.392496
+osm = "way/133349587"
+
+hours = "24/7"
+hours_note = "Seen from the outside. Only OpenStreetMap (historic=city_gate) was used; no page about the gate itself was read. No own site to check on 2026-10-29: an outdoor place with no site of its own. Hours are from OpenStreetMap only."
+last_entry_min = 0
+daylight_only = true
+weather = "outdoor"
+
+visit_min = 10
+visit_typical = 15
+price = "free"
+booking = "no"
+
+description = """A surviving gate of the old city wall at the south-east edge of the centre, where the Muurhuizen walk ends."""
+priority = 3
+
+[provenance]
+sources = ["https://www.openstreetmap.org/way/133349587"]
+hours_source = "https://www.openstreetmap.org/way/133349587"
+checked = 2026-10-29
+drafted_by = "agent"
+status = "confirmed"
+estimates = ["visit_min", "visit_typical", "lat", "lon", "hours"]
+status_reason = "provisional 2026-10-29: hours come from openstreetmap.org, not the venue's own site (no website set); confirmed unchecked until the trust mechanic"

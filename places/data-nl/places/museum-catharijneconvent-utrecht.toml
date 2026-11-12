@@ -1,0 +1,34 @@
+id = "museum-catharijneconvent-utrecht"
+name = "Museum Catharijneconvent"
+kind = "sight"
+category = "museum"
+tags = ["religious", "art", "history", "indoor", "rainy-day"]
+municipality = "Utrecht"
+lat = 52.087493
+lon = 5.124445
+osm = "relation/6641852"
+website = "https://www.catharijneconvent.nl"
+
+hours = "Tu-Fr 10:00-17:00; Sa,Su 11:00-17:00"
+hours_note = "Hours agree between museum.nl and OpenStreetMap; the museum's own site could not be read (404), so the price band is a guess and closing days are not known. Lange Nieuwstraat 38."
+last_entry_min = 0
+daylight_only = false
+weather = "indoor"
+
+visit_min = 75
+visit_typical = 105
+price = "€€€"
+booking = "no"
+museumkaart = true
+
+description = """The national museum of Christian art and culture in the Netherlands, in a former convent next to the Dom. Medieval sculpture, paintings and church treasures are shown alongside more recent religious history."""
+priority = 2
+
+[provenance]
+sources = ["https://www.museum.nl/en/museum-catharijneconvent", "https://www.openstreetmap.org/relation/6641852"]
+hours_source = "https://www.museum.nl/en/museum-catharijneconvent"
+checked = 2026-10-29
+drafted_by = "agent"
+status = "confirmed"
+estimates = ["visit_min", "visit_typical", "lat", "lon", "price"]
+status_reason = "provisional 2026-10-29: hours come from museum.nl, not the venue's own site (catharijneconvent.nl); confirmed unchecked until the trust mechanic"

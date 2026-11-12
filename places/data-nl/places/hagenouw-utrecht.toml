@@ -1,0 +1,36 @@
+id = "hagenouw-utrecht"
+name = "Hagenouw"
+kind = "food"
+category = "restaurant"
+tags = []
+municipality = "Utrecht"
+lat = 52.089188
+lon = 5.113564
+osm = "node/582755434"
+website = "https://hagenouw.net/"
+
+hours = "Su-Mo 12:00-20:30; Tu-Sa 10:00-21:30"
+hours_note = "Hours checked on the venue's own site on 2026-10-29 (https://hagenouw.net/; saved page cache-nl/raw/hagenouw-utrecht__1.html); they match OpenStreetMap. Price band is a guess."
+last_entry_min = 0
+daylight_only = false
+weather = "indoor"
+
+visit_min = 45
+visit_typical = 75
+price = "€€"
+booking = "no"
+
+cuisine = []
+meals = ["lunch", "dinner", "snack", "drinks"]
+
+description = """A restaurant near the station side of the old centre, open from midday on Sunday and Monday and from the morning on other days."""
+priority = 3
+
+[provenance]
+sources = ["https://www.openstreetmap.org/node/582755434", "https://hagenouw.net/"]
+hours_source = "https://hagenouw.net/"
+checked = 2026-10-29
+drafted_by = "agent"
+status = "confirmed"
+estimates = ["visit_min", "visit_typical", "lat", "lon", "price"]
+status_reason = "auto 2026-10-29: hours on hagenouw.net match OpenStreetMap node/582755434 for the next 366 days"

@@ -1,0 +1,33 @@
+id = "kruideniersmuseum-utrecht"
+name = "Kruideniersmuseum"
+kind = "sight"
+category = "museum"
+tags = ["history", "local-life", "indoor", "free", "rainy-day"]
+municipality = "Utrecht"
+lat = 52.093126
+lon = 5.120039
+osm = "node/34050698"
+website = "https://www.kruideniersmuseum.nl"
+
+hours = "Tu-Th 12:30-16:30; Fr-Su 11:30-17:00; Dec 31 off; PH off"
+hours_note = "Closed Mondays, on New Year's Eve and on the public holidays the museum lists (New Year's Day, Easter, King's Day, Ascension, Whit, Christmas and Boxing Day); this matches the Dutch holiday set. Closes at 16:00 on Good Friday (not encoded). Hoogt 10. Museumkaart not mentioned; admission is free."
+last_entry_min = 0
+daylight_only = false
+weather = "indoor"
+
+visit_min = 20
+visit_typical = 40
+price = "free"
+booking = "no"
+
+description = """A small museum of the grocer's trade in the old centre. Entry is free."""
+priority = 3
+
+[provenance]
+sources = ["https://www.kruideniersmuseum.nl/bezoek/"]
+hours_source = "https://www.kruideniersmuseum.nl/bezoek/"
+checked = 2026-10-29
+drafted_by = "agent"
+status = "confirmed"
+estimates = ["visit_min", "visit_typical", "lat", "lon"]
+status_reason = "venue hours 2026-10-29: from kruideniersmuseum.nl, not compared with OSM"

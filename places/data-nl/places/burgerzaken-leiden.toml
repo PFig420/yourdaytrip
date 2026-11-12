@@ -1,0 +1,37 @@
+id = "burgerzaken-leiden"
+name = "Burgerzaken"
+kind = "food"
+category = "restaurant"
+tags = []
+municipality = "Leiden"
+lat = 52.157687
+lon = 4.490739
+osm = "node/297038952"
+website = "https://restaurantburgerzaken.nl/"
+
+hours = "Mo 11:00-23:00; Tu-Th 10:00-23:00; Fr,Sa 10:00-24:00; Su 11:00-23:00"
+hours_note = "Hours from the venue's own site on 2026-10-29 (https://restaurantburgerzaken.nl/; saved page cache-nl/raw/burgerzaken-leiden__1.html): Mo 11:00-23:00; Tu-Th 10:00-23:00; Fr,Sa 10:00-24:00; Su 11:00-23:00. OpenStreetMap had: Mo 11:00-24:00; Tu-Sa 10:00-24:00; Su 11:00-24:00. The own-site value is used. A second page says daily from 10:00, Sunday and Monday from 11:00, which agrees. Price band is a guess."
+last_entry_min = 0
+daylight_only = false
+weather = "indoor"
+
+visit_min = 45
+visit_typical = 75
+price = "€€"
+booking = "no"
+
+cuisine = []
+meals = ["lunch", "dinner", "snack", "drinks"]
+diet = ["vegetarian"]
+
+description = """A restaurant in the old centre that is open all day, every day. The map entry says vegetarian dishes are available."""
+priority = 3
+
+[provenance]
+sources = ["https://www.openstreetmap.org/node/297038952", "https://restaurantburgerzaken.nl/"]
+hours_source = "https://restaurantburgerzaken.nl/"
+checked = 2026-10-29
+drafted_by = "agent"
+status = "confirmed"
+estimates = ["visit_min", "visit_typical", "lat", "lon", "price"]
+status_reason = "venue hours 2026-10-29: from restaurantburgerzaken.nl, not compared with OSM"

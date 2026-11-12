@@ -1,0 +1,37 @@
+id = "restaurant-blauw-utrecht"
+name = "Restaurant Blauw"
+kind = "food"
+category = "restaurant"
+tags = []
+municipality = "Utrecht"
+lat = 52.087828
+lon = 5.119474
+osm = "node/874401794"
+website = "https://restaurantblauw.nl/"
+
+hours = "Su-Th 17:00-22:00; Fr-Sa 17:00-22:30"
+hours_note = "Hours checked on the venue's own site on 2026-10-29 (https://restaurantblauw.nl/; saved page cache-nl/raw/restaurant-blauw-utrecht__1.html); they match OpenStreetMap. Price band is a guess."
+last_entry_min = 0
+daylight_only = false
+weather = "indoor"
+
+visit_min = 45
+visit_typical = 75
+price = "€€€"
+booking = "no"
+
+cuisine = ["indonesian"]
+meals = ["dinner", "drinks"]
+diet = ["vegetarian", "vegan"]
+
+description = """An Indonesian restaurant south of the Dom, open for dinner every day. The map entry lists vegetarian and vegan dishes."""
+priority = 2
+
+[provenance]
+sources = ["https://www.openstreetmap.org/node/874401794", "https://restaurantblauw.nl/"]
+hours_source = "https://restaurantblauw.nl/"
+checked = 2026-10-29
+drafted_by = "agent"
+status = "confirmed"
+estimates = ["visit_min", "visit_typical", "lat", "lon", "price"]
+status_reason = "auto 2026-10-29: hours on restaurantblauw.nl match OpenStreetMap node/874401794 for the next 366 days"

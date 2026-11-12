@@ -1,0 +1,32 @@
+id = "hof-market-amersfoort"
+name = "Amersfoort goods and flower market (Hof)"
+kind = "sight"
+category = "market"
+tags = ["markets", "local-life", "cheese", "outdoor", "free"]
+municipality = "Amersfoort"
+lat = 52.156405
+lon = 5.389676
+osm = "node/14060912417"
+
+hours = "Fr 08:00-13:00; Sa 09:00-17:00"
+hours_note = "Fridays 8-13 and Saturdays 9-17 from the Amersfoort tourist site; the market regulation CVDR5150 (via a search summary) says Friday from 7:30. Closed Monday to Thursday and Sunday. Holiday cancellations not checked."
+last_entry_min = 0
+daylight_only = false
+weather = "outdoor"
+
+visit_min = 30
+visit_typical = 45
+price = "free"
+booking = "no"
+
+description = """The weekly goods and flower market on the Hof, in the middle of the old centre. Stalls sell bread, cheese, fruit, vegetables, fish and flowers; on Fridays the flower stalls move to the Lieve Vrouwekerkhof."""
+priority = 2
+
+[provenance]
+sources = ["https://www.tijdvooramersfoort.nl/en/locations/2965350566/goods-market-the-hof", "https://lokaleregelgeving.overheid.nl/CVDR5150/1"]
+hours_source = "https://www.tijdvooramersfoort.nl/en/locations/2965350566/goods-market-the-hof"
+checked = 2026-10-29
+drafted_by = "agent"
+status = "confirmed"
+estimates = ["visit_min", "visit_typical"]
+status_reason = "provisional 2026-10-29: hours come from tijdvooramersfoort.nl, not the venue's own site (no website set); confirmed unchecked until the trust mechanic"

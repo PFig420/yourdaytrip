@@ -1,0 +1,35 @@
+id = "museum-de-lakenhal-leiden"
+name = "Museum De Lakenhal"
+kind = "sight"
+category = "museum"
+tags = ["art", "history", "indoor", "rainy-day"]
+municipality = "Leiden"
+lat = 52.162986
+lon = 4.487553
+osm = "node/11835504102"
+website = "https://www.lakenhal.nl"
+
+hours = "Tu-Su 10:00-17:00; Jan 01 off; Apr 27 off; Oct 03 10:00-13:00; Dec 25 off; Dec 31 Tu-Su 10:00-16:00"
+hours_note = "Closed Mondays; it opens on a few Mondays (29 March and 17 May 2027, which are Easter and Whit Monday) and these are not encoded. 3 October: free entry until 13:00, closed after. 10 May 2026 is hard to reach because of the Leiden Marathon. Last entry not published."
+last_entry_min = 0
+daylight_only = false
+weather = "indoor"
+
+visit_min = 60
+visit_typical = 90
+price = "€€€"
+ticket_eur = 16.0
+booking = "no"
+museumkaart = true
+
+description = """The city museum of Leiden, in a former cloth hall, with Leiden art from the Golden Age, design and the history of the city. Rembrandt and his Leiden contemporaries are among the painters shown."""
+priority = 1
+
+[provenance]
+sources = ["https://www.lakenhal.nl/en/story/visitor-information-pratical-information", "https://www.lakenhal.nl/en"]
+hours_source = "https://www.lakenhal.nl/en/story/visitor-information-pratical-information"
+checked = 2026-10-29
+drafted_by = "agent"
+status = "confirmed"
+estimates = ["visit_min", "visit_typical", "lat", "lon"]
+status_reason = "venue hours 2026-10-29: from lakenhal.nl, not compared with OSM"

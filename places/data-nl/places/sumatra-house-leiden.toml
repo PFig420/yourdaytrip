@@ -1,0 +1,37 @@
+id = "sumatra-house-leiden"
+name = "Sumatra House"
+kind = "food"
+category = "restaurant"
+tags = []
+municipality = "Leiden"
+lat = 52.163115
+lon = 4.486217
+osm = "node/2913148836"
+website = "https://www.sumatrahouse.com/"
+
+hours = "Mo-Su 17:00-22:30"
+hours_note = "Hours checked on the venue's own site on 2026-10-29 (https://sumatrahouse.com/openingstijden/; saved page cache-nl/raw/sumatra-house-leiden__3.html); they match OpenStreetMap. Price band is a guess."
+last_entry_min = 0
+daylight_only = false
+weather = "indoor"
+
+visit_min = 45
+visit_typical = 75
+price = "€€"
+booking = "no"
+
+cuisine = ["indonesian"]
+meals = ["dinner", "drinks"]
+diet = ["vegetarian"]
+
+description = """An Indonesian restaurant near the station side of the centre, open for dinner every day. The map entry lists vegetarian dishes."""
+priority = 3
+
+[provenance]
+sources = ["https://www.openstreetmap.org/node/2913148836", "https://www.sumatrahouse.com/", "https://sumatrahouse.com/openingstijden/"]
+hours_source = "https://sumatrahouse.com/openingstijden/"
+checked = 2026-10-29
+drafted_by = "agent"
+status = "confirmed"
+estimates = ["visit_min", "visit_typical", "lat", "lon", "price"]
+status_reason = "auto 2026-10-29: hours on sumatrahouse.com match OpenStreetMap node/2913148836 for the next 366 days"

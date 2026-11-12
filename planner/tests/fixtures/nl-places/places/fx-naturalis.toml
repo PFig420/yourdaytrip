@@ -1,0 +1,29 @@
+# TEST FIXTURE (NL1-RegionsAndMotis.md 4): invented for the end-to-end test; not a real record.
+id = "fx-naturalis"
+name = "Fixture Naturalis"
+kind = "sight"
+category = "museum"
+tags = ["science","indoor"]
+municipality = "Leiden"
+lat = 52.1579
+lon = 4.4756
+hours = "Tu-Su 10:00-17:00"
+hours_note = ""
+last_entry_min = 0
+daylight_only = false
+weather = "indoor"
+visit_min = 60
+visit_typical = 90
+price = "€€"
+booking = "no"
+museumkaart = true
+description = """Fixture place for tests."""
+priority = 2
+
+[provenance]
+sources = ["fixture"]
+hours_source = "fixture"
+checked = 2026-10-29
+drafted_by = "fixture"
+status = "confirmed"
+estimates = []
