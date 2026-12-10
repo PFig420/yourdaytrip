@@ -1,0 +1,229 @@
+{
+ "built": "2026-12-10",
+ "feeds": [
+  {
+   "id": "cp",
+   "first_date": "20251214",
+   "last_date": "20261212"
+  },
+  {
+   "id": "av",
+   "first_date": "20261019",
+   "last_date": "20270911"
+  }
+ ],
+ "aveiro_feed_version": "20261019",
+ "places": 117,
+ "tile_url": "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+ "tile_attribution": "© OpenStreetMap contributors",
+ "scenarios": [
+  {
+   "id": "heritage",
+   "title": "Saturday from Porto: history and azulejos",
+   "plans": 3,
+   "request": {
+    "origin": {
+     "id": "porto-campanha",
+     "name": "Porto Campanhã",
+     "lat": 41.14871926,
+     "lon": -8.584835348
+    },
+    "date": "2026-12-12",
+    "leave_after": "08:00",
+    "back_by": "21:00",
+    "deadline": "home",
+    "interests": [
+     "history",
+     "azulejos",
+     "art-nouveau"
+    ],
+    "text": "",
+    "pace": "relaxed",
+    "weather": "any",
+    "include_food": true
+   }
+  },
+  {
+   "id": "ria",
+   "title": "Saturday from Porto: the ria and the salt pans",
+   "plans": 3,
+   "request": {
+    "origin": {
+     "id": "porto-sao-bento",
+     "name": "Porto São Bento",
+     "lat": 41.14556679,
+     "lon": -8.610221145
+    },
+    "date": "2026-12-12",
+    "leave_after": "08:30",
+    "back_by": "21:00",
+    "deadline": "home",
+    "interests": [
+     "maritime",
+     "ria",
+     "boat",
+     "salt"
+    ],
+    "text": "",
+    "pace": "relaxed",
+    "weather": "any",
+    "include_food": true
+   }
+  },
+  {
+   "id": "beach",
+   "title": "Saturday from Porto: beaches and viewpoints",
+   "plans": 3,
+   "request": {
+    "origin": {
+     "id": "porto-campanha",
+     "name": "Porto Campanhã",
+     "lat": 41.14871926,
+     "lon": -8.584835348
+    },
+    "date": "2026-12-12",
+    "leave_after": "09:00",
+    "back_by": "20:00",
+    "deadline": "home",
+    "interests": [
+     "beach",
+     "nature",
+     "viewpoint"
+    ],
+    "text": "",
+    "pace": "relaxed",
+    "weather": "any",
+    "include_food": true
+   }
+  },
+  {
+   "id": "packed",
+   "title": "Friday from Porto: art and local life, packed",
+   "plans": 1,
+   "request": {
+    "origin": {
+     "id": "porto-campanha",
+     "name": "Porto Campanhã",
+     "lat": 41.14871926,
+     "lon": -8.584835348
+    },
+    "date": "2026-12-11",
+    "leave_after": "08:00",
+    "back_by": "22:00",
+    "deadline": "home",
+    "interests": [
+     "art",
+     "street-art",
+     "local-life"
+    ],
+    "text": "",
+    "pace": "packed",
+    "weather": "any",
+    "include_food": true
+   }
+  },
+  {
+   "id": "rain",
+   "title": "Rainy Saturday from Porto",
+   "plans": 3,
+   "request": {
+    "origin": {
+     "id": "porto-sao-bento",
+     "name": "Porto São Bento",
+     "lat": 41.14556679,
+     "lon": -8.610221145
+    },
+    "date": "2026-12-12",
+    "leave_after": "09:30",
+    "back_by": "19:30",
+    "deadline": "home",
+    "interests": [
+     "indoor",
+     "rainy-day",
+     "history"
+    ],
+    "text": "",
+    "pace": "relaxed",
+    "weather": "rain",
+    "include_food": true
+   }
+  },
+  {
+   "id": "family",
+   "title": "Saturday from Porto with kids",
+   "plans": 3,
+   "request": {
+    "origin": {
+     "id": "porto-campanha",
+     "name": "Porto Campanhã",
+     "lat": 41.14871926,
+     "lon": -8.584835348
+    },
+    "date": "2026-12-12",
+    "leave_after": "09:00",
+    "back_by": "19:00",
+    "deadline": "home",
+    "interests": [
+     "family",
+     "kids",
+     "nature"
+    ],
+    "text": "",
+    "pace": "relaxed",
+    "weather": "any",
+    "include_food": true
+   }
+  },
+  {
+   "id": "leaveby",
+   "title": "Saturday from Porto: leave Aveiro by 18:30",
+   "plans": 3,
+   "request": {
+    "origin": {
+     "id": "porto-campanha",
+     "name": "Porto Campanhã",
+     "lat": 41.14871926,
+     "lon": -8.584835348
+    },
+    "date": "2026-12-12",
+    "leave_after": "10:00",
+    "back_by": "18:30",
+    "deadline": "leave",
+    "interests": [
+     "architecture",
+     "walk"
+    ],
+    "text": "",
+    "pace": "relaxed",
+    "weather": "any",
+    "include_food": true
+   }
+  },
+  {
+   "id": "local",
+   "title": "Friday afternoon from Aveiro station",
+   "plans": 3,
+   "request": {
+    "origin": {
+     "id": "aveiro-station",
+     "name": "Aveiro station",
+     "lat": 40.64342677,
+     "lon": -8.640761068
+    },
+    "date": "2026-12-11",
+    "leave_after": "13:00",
+    "back_by": "19:30",
+    "deadline": "home",
+    "interests": [
+     "porcelain",
+     "science",
+     "art"
+    ],
+    "text": "",
+    "pace": "relaxed",
+    "weather": "any",
+    "include_food": true
+   }
+  }
+ ]
+}

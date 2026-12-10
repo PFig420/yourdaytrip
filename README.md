@@ -6,6 +6,8 @@ Most trip planners answer "what's near me?". YourDayTrip answers a different que
 
 Regions: **Aveiro, Portugal** (pilot, visitors arriving by train from Porto) and **Leiden, Utrecht and Amersfoort, Netherlands**.
 
+**[Live demo](https://yourdaytrip.pedrofigueiredoproject.workers.dev)**: example plans for real days from Porto to Aveiro, computed by the code-only planner (see [`demo/`](demo/)).
+
 > Status: working prototype, not launched. Timetable and map data are not included in this repository (see [Data](#data)).
 
 ![Planner test page: request form, map of the day's route in Aveiro and three alternative plans](docs/screenshot-planner.png)

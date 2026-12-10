@@ -1,0 +1,9 @@
+// Cloudflare Worker that serves demo/site as static assets (no server code, no secrets).
+// Workers Builds settings: root directory "demo", no build command, deploy command "npx wrangler deploy".
+{
+  "name": "yourdaytrip",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./site"
+  }
+}
