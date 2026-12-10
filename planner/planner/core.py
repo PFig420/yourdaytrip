@@ -5,9 +5,12 @@ import datetime as dt
 import functools
 import re
 import time
+import unicodedata
 import tomllib
 import zipfile
 from pathlib import Path
+
+from pydantic import BaseModel
 
 from . import fallback as fb
 from . import freetime
@@ -114,10 +117,6 @@ class Planner:
             usage = Usage()
             whys = {c["id"]: _fallback_why(pack.items[c["id"]]) for c in pack.candidates}
             th = self.cfg.get("generator", {}).get("themes", {}).get(draft.theme) if draft.theme else None
-            if th:
-                for c in pack.candidates:
-                    if c["kind"] in ("sight", "activity") and gen._matches(c, th):
-                        whys[c["id"]] = "; ".join(x for x in (whys[c["id"]], "fits: " + th["label"]) if x)
             plan = self._finish(req, pack, draft.stops, res, "generated", 0, usage, warnings, self._generated_title(req, pack, draft, th),
                                 whys, t0, debug)
             plans.append(plan)
@@ -128,17 +127,29 @@ class Planner:
                 return [self._no_plan(req, errs, warnings, Usage(), t0, "fallback", 0, debug)]
             assert not fres.errors
             whys = {c["id"]: _fallback_why(pack.items[c["id"]]) for c in pack.candidates}
-            plans = [self._finish(req, pack, stops, fres, "fallback", 0, Usage(), warnings, _fallback_title(req), whys, t0, debug)]
+            sights = [p for p, _ in stops if pack.items[p].place.get("kind") in ("sight", "activity")] if stops else []
+            plans = [self._finish(req, pack, stops, fres, "fallback", 0, Usage(), warnings, self._sights_title(req, pack, sights), whys, t0,
+                                  debug)]
         if debug:
             for p in plans:
                 p.debug = {**(p.debug or {}), "generator": info}
         return plans
 
     def _generated_title(self, req, pack, draft, th) -> str:
-        if not th:
+        return self._sights_title(req, pack, [p for p, _ in draft.stops if p in draft.sights], th)
+
+    def _sights_title(self, req, pack, sights, th=None) -> str:
+        """'<theme>: <best sight> and <next>'. The theme label only when every sight in the plan matches it (a draw's
+        theme is a bias, not a guarantee, and a broad label such as "Beaches and nature" misleads on a plan of walks);
+        otherwise just the two names. No sights: 'A day from <origin>'."""
+        if not sights:
             return _fallback_title(req)
-        sights = sorted((p for p, _ in draft.stops if p in draft.sights), key=lambda p: -pack.items[p].score)[:2]
-        return th["label"] + ": " + " and ".join(self.lib.get(p).name for p in sights)
+        cand = {c["id"]: c for c in pack.candidates}
+        fits = {p for p in sights if th and p in cand and gen._matches(cand[p], th)}
+        label = th["label"] + ": " if th and len(fits) == len(sights) else ""
+        best = sorted(sights, key=lambda p: (p not in fits, -pack.items[p].score))[:2] if label else \
+            sorted(sights, key=lambda p: -pack.items[p].score)[:2]
+        return label + " · ".join(self.lib.get(p).name for p in best)     # names may contain "and" themselves
 
     @zoned
     def plan(self, req: PlanRequest, use_llm: bool = False, debug: bool = False) -> DayPlan:
@@ -263,6 +274,7 @@ class Planner:
             w.append("Draft place records (hours not confirmed): " + ", ".join(drafts) + ".")
         w += list(self.engine.warnings)
         res.timeline = freetime.apply(self.sched, req, res)      # after validation: long waits become free time
+        res.timeline = _tidy_ends(res.timeline, req.origin.name)
         for e in res.timeline:
             if isinstance(e, Visit) and not e.reason:
                 e.reason = whys.get(e.place_id, "")     # the model's why, or the fallback's shortlist reasons
@@ -271,6 +283,7 @@ class Planner:
                        last_safe_return=safe, plan_b=plan_b, disclaimers=self._disclaimers(),
                        warnings=list(dict.fromkeys(w)), usage=usage, attempt_errors=list(self._attempt_errors),
                        debug=self._debug(debug))
+        _respell(plan, {_fold(n): n for n in (o["name"] if isinstance(o, dict) else o.name for o in self.origins.values())})
         self._narrate(plan, whys)
         usage.latency_s = round(time.perf_counter() - t0, 3)
         return plan
@@ -316,8 +329,96 @@ def _add_usage(usage: Usage, u: dict):
     usage.cache_write_tokens += u.get("cache_write_tokens", 0)
 
 
+SHORT_WALK_M = 50          # a walk this short between the start point and its own station is not shown
+
+
 def _fallback_why(item) -> str:
-    return "; ".join(item.why[:2])
+    """A visit's reason in a code-made plan, written for the traveller, as sentences: the interests it matches (for a
+    meal place, what the place is), then a weather caveat. The shortlist's other reasons (the usable window "open
+    09:29-17:07", ride counts, fixed entry times, "daylight only", which the scheduler already respects) are planner
+    inputs: shown to people, the window reads as wrong opening hours."""
+    place = item.place
+    tags = [w[len("matches "):] for w in item.why if w.startswith("matches ") and not w.startswith('matches "')]
+    text = [w[len("matches "):] for w in item.why if w.startswith('matches "')]
+    out = []
+    if place.get("kind") == "food":
+        out.append(_about(place))
+    else:
+        if tags:
+            out.append("Matches your interests: " + ", ".join(t.replace("-", " ") for t in tags))
+        if text:
+            out.append("Matches " + text[0])
+        if not out:                               # no interest matched: say what the place is (every visit carries a reason)
+            out.append(_about(place))
+    if "partly outdoors: check the weather" in item.why:
+        out.append("Partly outdoors: check the weather")
+    return " ".join(x if x.endswith((".", "…", "!", "?")) else x + "." for x in out if x)
+
+
+def _about(place: dict, limit: int = 160) -> str:
+    """The first sentence of the curated description, cut at a word boundary; else the cuisine or the category."""
+    d = (place.get("description") or "").strip()
+    if d:
+        first = re.split(r"(?<=[.!?])\s", d, maxsplit=1)[0]
+        return first if len(first) <= limit else first[:limit].rsplit(" ", 1)[0] + "…"
+    if place.get("cuisine"):
+        return "Cuisine: " + ", ".join(place["cuisine"])
+    return str(place.get("category") or "").replace("-", " ").capitalize()
+
+
+def _fold(name: str) -> str:
+    return unicodedata.normalize("NFKD", name).encode("ascii", "ignore").decode().casefold().strip()
+
+
+NAME_FIELDS = {"board_stop", "alight_stop", "at", "from_", "to", "headsign", "change_at", "from_place", "target"}
+
+
+def _respell(obj, by: dict) -> None:
+    """In place, through the whole plan (timeline, plan B, last safe return): a stop name that is a start point's name
+    without accents takes the start point's spelling (CP's feed writes "Porto Campanha" and "Porto Sao Bento").
+    `by` maps folded names to start point names. Names only; ids and times are unchanged."""
+    if isinstance(obj, list):
+        for x in obj:
+            _respell(x, by)
+    elif isinstance(obj, dict):                   # plan B's next journey and the safe return's vehicles are plain dicts
+        for k, v in obj.items():
+            if k in NAME_FIELDS | {"from"} and isinstance(v, str):
+                if v not in by.values() and _fold(v) in by:
+                    obj[k] = by[_fold(v)]
+            elif isinstance(v, (list, dict, BaseModel)):
+                _respell(v, by)
+    elif isinstance(obj, BaseModel):
+        for f in type(obj).model_fields:
+            v = getattr(obj, f)
+            if f in NAME_FIELDS and isinstance(v, str):
+                if v not in by.values() and _fold(v) in by:
+                    setattr(obj, f, by[_fold(v)])
+            elif isinstance(v, (list, dict, BaseModel)):
+                _respell(v, by)
+
+
+def _tidy_ends(timeline, origin: str) -> list:
+    """Drop what a traveller does not need at the start and end of the day: a wait at the start point (they simply
+    leave later), and a walk of at most SHORT_WALK_M between the start point and its own station. A first or last
+    stop whose name is the start point's without accents takes the start point's spelling (CP's feed writes
+    "Porto Campanha" and "Porto Sao Bento"). Times are unchanged."""
+    tl = list(timeline)
+    home = _fold(origin)
+    while tl and tl[0].type == "wait" and tl[0].at == origin:
+        tl.pop(0)
+    if len(tl) > 1 and tl[0].type == "walk" and tl[0].from_ == origin and tl[0].metres <= SHORT_WALK_M and tl[1].type == "ride":
+        if tl[1].board_stop == tl[0].to:
+            tl[1].board_stop = origin
+        tl.pop(0)
+    if len(tl) > 1 and tl[-1].type == "walk" and tl[-1].to == origin and tl[-1].metres <= SHORT_WALK_M and tl[-2].type == "ride":
+        if tl[-2].alight_stop == tl[-1].from_:
+            tl[-2].alight_stop = origin
+        tl.pop()
+    if tl and tl[0].type == "ride" and _fold(tl[0].board_stop) == home:
+        tl[0].board_stop = origin
+    if tl and tl[-1].type == "ride" and _fold(tl[-1].alight_stop) == home:
+        tl[-1].alight_stop = origin
+    return tl
 
 
 def _fallback_title(req) -> str:
