@@ -12,4 +12,4 @@ Needs the timetable feeds and map data (see the main README, "Data"). From the r
 PYTHONPATH=planner:places:engine python demo/build.py
 ```
 
-Every example date must fall inside every feed's calendar; the script stops otherwise. Commit `demo/site/` and push. The Cloudflare Worker (`wrangler.jsonc`) redeploys `demo/site/` on every push to `main`.
+Every example date must fall inside every feed's calendar; the script stops otherwise. Each example uses the generator's seed 0, except the beaches example (seed 2, chosen by hand so that one of its plans includes a beach; see the comment in `build.py`). Commit `demo/site/` and push. The Cloudflare Worker (`wrangler.jsonc`) redeploys `demo/site/` on every push to `main`.

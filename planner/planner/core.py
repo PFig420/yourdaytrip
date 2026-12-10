@@ -111,14 +111,15 @@ class Planner:
         out = gen.generate(self.sched, pack, req, self.cfg, n=n, seed=seed, exclude=set(exclude))
         self.last_generation = out
         info = {"themes": out.themes, "drawn": out.drawn, "verified": out.verified, "passed": out.passed, "failed": out.failed}
-        plans = []
+        plans, titles = [], set()
         for draft, res in out.plans:
             assert not res.errors      # nothing is shown that has not passed the scheduler
             usage = Usage()
             whys = {c["id"]: _fallback_why(pack.items[c["id"]]) for c in pack.candidates}
             th = self.cfg.get("generator", {}).get("themes", {}).get(draft.theme) if draft.theme else None
-            plan = self._finish(req, pack, draft.stops, res, "generated", 0, usage, warnings, self._generated_title(req, pack, draft, th),
-                                whys, t0, debug)
+            title = self._generated_title(req, pack, draft, th, avoid=titles)
+            titles.add(title)
+            plan = self._finish(req, pack, draft.stops, res, "generated", 0, usage, warnings, title, whys, t0, debug)
             plans.append(plan)
         if not plans:
             stops, fres = fb.build(self.sched, pack, req)
@@ -135,21 +136,24 @@ class Planner:
                 p.debug = {**(p.debug or {}), "generator": info}
         return plans
 
-    def _generated_title(self, req, pack, draft, th) -> str:
-        return self._sights_title(req, pack, [p for p, _ in draft.stops if p in draft.sights], th)
+    def _generated_title(self, req, pack, draft, th, avoid=()) -> str:
+        return self._sights_title(req, pack, [p for p, _ in draft.stops if p in draft.sights], th, avoid)
 
-    def _sights_title(self, req, pack, sights, th=None) -> str:
+    def _sights_title(self, req, pack, sights, th=None, avoid=()) -> str:
         """'<theme>: <best sight> and <next>'. The theme label only when every sight in the plan matches it (a draw's
         theme is a bias, not a guarantee, and a broad label such as "Beaches and nature" misleads on a plan of walks);
-        otherwise just the two names. No sights: 'A day from <origin>'."""
+        otherwise just the two names. A title in `avoid` (an earlier plan of the same answer) is replaced by the next
+        pair of the plan's sights that gives a new one. No sights: 'A day from <origin>'."""
         if not sights:
             return _fallback_title(req)
         cand = {c["id"]: c for c in pack.candidates}
         fits = {p for p in sights if th and p in cand and gen._matches(cand[p], th)}
         label = th["label"] + ": " if th and len(fits) == len(sights) else ""
-        best = sorted(sights, key=lambda p: (p not in fits, -pack.items[p].score))[:2] if label else \
-            sorted(sights, key=lambda p: -pack.items[p].score)[:2]
-        return label + " · ".join(self.lib.get(p).name for p in best)     # names may contain "and" themselves
+        order = sorted(sights, key=lambda p: (p not in fits, -pack.items[p].score)) if label else \
+            sorted(sights, key=lambda p: -pack.items[p].score)
+        pairs = [order[:2]] + [[a, b] for i, a in enumerate(order) for b in order[i + 1:]]
+        titles = [label + " · ".join(self.lib.get(p).name for p in pair) for pair in pairs]     # names may contain "and"
+        return next((t for t in titles if t not in avoid), titles[0])
 
     @zoned
     def plan(self, req: PlanRequest, use_llm: bool = False, debug: bool = False) -> DayPlan:

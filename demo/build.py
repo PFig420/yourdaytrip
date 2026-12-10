@@ -22,14 +22,17 @@ from planner.models import PlanRequest
 SITE = Path(__file__).with_name("site")
 OUT = SITE / "data"
 
-# id, title, origin id, date, leave after, deadline time, deadline kind, interests, pace, weather
+# id, title, origin id, date, leave after, deadline time, deadline kind, interests, pace, weather[, seed]
+# The seed is the generator's (the test page's "Different ones" button steps it); 0 unless set. The beaches example
+# uses seed 2, chosen by hand: with seed 0 none of its three plans includes a beach (PlanGenerator.md: drafts are
+# scored per stop, so a day built around one long beach visit ranks below days of several short stops).
 SCENARIOS = [
     ("heritage", "Saturday from Porto: history and azulejos", "porto-campanha", "2026-12-12", "08:00", "21:00", "home",
      ["history", "azulejos", "art-nouveau"], "relaxed", "any"),
     ("ria", "Saturday from Porto: the ria and the salt pans", "porto-sao-bento", "2026-12-12", "08:30", "21:00", "home",
      ["maritime", "ria", "boat", "salt"], "relaxed", "any"),
     ("beach", "Saturday from Porto: beaches and viewpoints", "porto-campanha", "2026-12-12", "09:00", "20:00", "home",
-     ["beach", "nature", "viewpoint"], "relaxed", "any"),
+     ["beach", "nature", "viewpoint"], "relaxed", "any", 2),
     ("packed", "Friday from Porto: art and local life, packed", "porto-campanha", "2026-12-11", "08:00", "22:00", "home",
      ["art", "street-art", "local-life"], "packed", "any"),
     ("rain", "Rainy Saturday from Porto", "porto-sao-bento", "2026-12-12", "09:30", "19:30", "home",
@@ -50,13 +53,14 @@ def main() -> int:
     last = min(f["last_date"] for f in health["feeds"])
     OUT.mkdir(parents=True, exist_ok=True)
     index = []
-    for sid, title, origin, date, after, by, kind, interests, pace, weather in SCENARIOS:
+    for sid, title, origin, date, after, by, kind, interests, pace, weather, *rest in SCENARIOS:
+        seed = rest[0] if rest else 0
         if not first <= date.replace("-", "") <= last:
             print(f"{sid}: {date} is outside the feeds ({first}-{last})", file=sys.stderr)
             return 1
         req = PlanRequest(origin=pl.origins[origin], date=date, leave_after=after, back_by=by, deadline=kind,
                           interests=interests, pace=pace, weather=weather)
-        plans = pl.plans(req, n=3, seed=0)
+        plans = pl.plans(req, n=3, seed=seed)
         out = []
         for p in plans:
             if p.status == "ok":
@@ -67,7 +71,7 @@ def main() -> int:
         if not ok:
             continue
         (OUT / f"{sid}.json").write_text(json.dumps({"plans": out}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
-        index.append({"id": sid, "title": title, "plans": ok, "request": out[0]["request"]})
+        index.append({"id": sid, "title": title, "plans": ok, "seed": seed, "request": out[0]["request"]})
     meta = {
         "built": dt.date.today().isoformat(),
         "feeds": [{"id": f["id"], "first_date": f["first_date"], "last_date": f["last_date"]} for f in health["feeds"]],

@@ -66,3 +66,10 @@ def test_theme_label_only_when_every_sight_fits(pl):
                 if e.type == "visit" and not e.meal and not e.inserted:
                     pl_ = pl.lib.get(e.place_id)
                     assert set(pl_.tags) & set(th["tags"]) or pl_.category in th.get("categories", []), (p.title, e.name)
+
+
+def test_plans_of_one_answer_have_different_titles(pl):
+    for kw in ({"origin": "aveiro-station", "a": "13:00", "b": "19:30", "interests": ["porcelain", "science", "art"]},
+               {"interests": ["history", "maritime"]}):
+        titles = [p.title for p in _plans(pl, **kw) if p.status == "ok"]
+        assert len(titles) == len(set(titles)), titles

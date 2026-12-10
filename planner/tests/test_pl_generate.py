@@ -235,3 +235,17 @@ def test_http_plans(make):
     assert c.post("/plans", json={**BODY, "back_by": "07:00"}).status_code == 422
     assert c.post("/plans", json={**BODY, "interests": ["nope"]}).status_code == 422
     assert c.post("/plans?n=0", json=BODY).status_code == 422
+
+
+def test_estimate_accepts_a_late_lunch_the_scheduler_accepts(pl):
+    """A meal starts inside its window and ends before the place closes, as the scheduler judges it; the shortlist slot,
+    which ends with the meal window, is not the limit. Costa Nova beach 11:48-14:18, then a 14:25 lunch at Canastra
+    (open to 02:00) running past 15:00."""
+    req = request(date="2026-12-12", a="09:00", b="20:00", interests=["beach", "nature", "viewpoint"])
+    pk = packmod.build(pl.lib, pl.engine, req, gen.pack_config(pl.cfg))
+    draft = [("praia-costa-nova", 150), ("canastra-do-fidalgo-costa-nova", 90)]
+    e = gen.estimate(draft, pk, req, pl.cfg, pl.lib.cfg.meals)
+    assert e.ok and e.meals == ("lunch",)
+    assert not pl.sched.schedule(req, draft, pack_ids=pk.ids, pool=pk).errors
+    late = [("praia-costa-nova", 150), ("canastra-do-fidalgo-costa-nova", 90 + 12 * 60)]     # a "lunch" past closing
+    assert gen.estimate(late, pk, req, pl.cfg, pl.lib.cfg.meals).why in ("closed", "late")

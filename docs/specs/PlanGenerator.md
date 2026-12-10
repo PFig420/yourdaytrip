@@ -45,6 +45,7 @@ A draft is an ordered list of `(place_id, minutes)`. `estimate(draft, pack, req,
 - **The first leg** arrives at the candidate's `earliest_arrival`. **Each later leg** takes `hints[a][b]` minutes. A missing pair makes the draft infeasible.
 - **Entry:** the visit starts at the arrival or at the next slot's `from`, whichever is later. That must be no later than the slot's `enter_by`, or must be a listed fixed entry time. The wait must be at most `[schedule] max_wait_min`.
 - **The end** is start plus minutes, and must be no later than the candidate's `leave_by` (the latest departure that still gets home). A food stop must start inside the window of the meal it serves.
+  - **Food stops are judged as the scheduler judges them (2026-12-10):** the visit starts at the arrival, inside a meal window, and must end before the place *closes* (its own opening hours). The shortlist slot, which ends with the meal window, is not the limit: it rejected a 14:25 lunch after a long beach visit that the scheduler accepts.
 - **Pace:** at most `MAX_STOPS[req.pace]` stops, and at least 2.
 - **Slack:** require `slack_min` (default 5) before `enter_by` and `leave_by`.
   - Hints are measured at one reference time, and Aveiro's buses are infrequent, so the estimate can be wrong in either direction.
@@ -97,8 +98,9 @@ Build each draft like `fallback._build`, but with sampling instead of "first fea
 - A new `seed` changes the draws.
 
 ### 3.7 Words
-- **Title:** the theme label plus the two highest-utility sights ("The ria and the salt pans: Ecomuseu Marinha da Troncalhada and Costa Nova"), or for no theme `_fallback_title(req)`'s form.
-- **Each visit's `reason`:** `_fallback_why`, plus "fits: <theme label>" when the theme matched.
+- **Title (changed 2026-12-10):** the two highest-utility sights joined by " · ". The theme label goes in front ("The ria and the salt pans: Ecomuseu Marinha da Troncalhada · Moliceiro boat tour") only when *every* sight in the plan matches the theme; a draw's theme is a bias, not a guarantee. Plans of one answer get different titles (the next pair of sights). No sights: `_fallback_title(req)`'s form.
+- **Each visit's `reason` (changed 2026-12-10):** `_fallback_why` writes for the traveller: "Matches your interests: …", else the first sentence of the description (meal places always get it), plus "Partly outdoors: check the weather". The shortlist's other reasons (the usable window "open 09:29-17:07", ride counts, "daylight only") are planner inputs and are not shown. No "fits: <theme label>".
+- **Start and end of the day (2026-12-10):** no wait at the start point, no walk of 50 m or less between the start point and its own station, and stop names that are a start point without accents take its spelling.
 - **No narrative.** It runs only for `source = "llm"` and stays that way.
 
 ### 3.8 Config

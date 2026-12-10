@@ -21,6 +21,7 @@
    "id": "heritage",
    "title": "Saturday from Porto: history and azulejos",
    "plans": 3,
+   "seed": 0,
    "request": {
     "origin": {
      "id": "porto-campanha",
@@ -47,6 +48,7 @@
    "id": "ria",
    "title": "Saturday from Porto: the ria and the salt pans",
    "plans": 3,
+   "seed": 0,
    "request": {
     "origin": {
      "id": "porto-sao-bento",
@@ -74,6 +76,7 @@
    "id": "beach",
    "title": "Saturday from Porto: beaches and viewpoints",
    "plans": 3,
+   "seed": 2,
    "request": {
     "origin": {
      "id": "porto-campanha",
@@ -100,6 +103,7 @@
    "id": "packed",
    "title": "Friday from Porto: art and local life, packed",
    "plans": 1,
+   "seed": 0,
    "request": {
     "origin": {
      "id": "porto-campanha",
@@ -126,6 +130,7 @@
    "id": "rain",
    "title": "Rainy Saturday from Porto",
    "plans": 3,
+   "seed": 0,
    "request": {
     "origin": {
      "id": "porto-sao-bento",
@@ -152,6 +157,7 @@
    "id": "family",
    "title": "Saturday from Porto with kids",
    "plans": 3,
+   "seed": 0,
    "request": {
     "origin": {
      "id": "porto-campanha",
@@ -178,6 +184,7 @@
    "id": "leaveby",
    "title": "Saturday from Porto: leave Aveiro by 18:30",
    "plans": 3,
+   "seed": 0,
    "request": {
     "origin": {
      "id": "porto-campanha",
@@ -203,6 +210,7 @@
    "id": "local",
    "title": "Friday afternoon from Aveiro station",
    "plans": 3,
+   "seed": 0,
    "request": {
     "origin": {
      "id": "aveiro-station",

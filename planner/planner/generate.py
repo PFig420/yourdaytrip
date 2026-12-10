@@ -53,6 +53,20 @@ def _cand(pack) -> dict:
     return m
 
 
+def _open_until(pack, pid, d, t) -> int | None:
+    """The closing time of the opening interval that contains t (the place's own hours, not the shortlist's meal-window
+    slot), or None when it is closed at t. Public holidays are not considered: the scheduler still checks every draft."""
+    m = pack.__dict__.setdefault("_opening", {})
+    if pid not in m:
+        from places.hours import HoursError, parse
+        from places.shortlist import wall
+        try:
+            m[pid] = [(wall(d, a), wall(d, b)) for a, b in parse(pack.items[pid].place.get("hours") or "").intervals(d, False)]
+        except HoursError:
+            m[pid] = []
+    return next((b for a, b in m[pid] if a <= t < b), None)
+
+
 def _windows(pack, req, meals_cfg):
     from places.shortlist import wall_window
     d = dt.date.fromisoformat(req.date)
@@ -93,8 +107,14 @@ def _estimate(draft, pack, req, cfg, wins, partial=False) -> Est:
                 return Est(False, why="no_hint")
             arr = t + leg * 60
         fixed = "fixed_entry_times" in c
+        food = c["kind"] in ("food", "drink")
         start, slot = None, None
-        for s in item.slots:
+        if food and not fixed:
+            # as the scheduler judges a meal: it starts inside a meal window (checked below) and ends before the place
+            # closes (checked at the end). The shortlist's slot also ends with the meal window, which would reject a late
+            # lunch after a long visit that the scheduler accepts.
+            start = arr
+        for s in ([] if food and not fixed else item.slots):
             if fixed:
                 if s.start >= arr:
                     start, slot = s.start, s
@@ -105,7 +125,7 @@ def _estimate(draft, pack, req, cfg, wins, partial=False) -> Est:
         if start is None:
             return Est(False, why="closed")
         meal, allowed = None, max_wait
-        if c["kind"] in ("food", "drink"):
+        if food:
             # the scheduler does not wait for a meal window to open: the visit must already start inside it, with slack.
             # One exception it has: a dinner place reached on foot (a short leg) early becomes free time, up to max_free_time_min
             for m, (a, b) in sorted(((m, wins[m]) for m in c.get("meals", []) if m in wins), key=lambda x: x[1][0]):
@@ -118,7 +138,11 @@ def _estimate(draft, pack, req, cfg, wins, partial=False) -> Est:
             if meal is None:
                 return Est(False, why="meal_window")
         end = start + minutes * 60
-        if not fixed and end > slot.end:
+        if food and not fixed:
+            close = _open_until(pack, pid, dt.date.fromisoformat(req.date), start)
+            if close is None or end > close:
+                return Est(False, why="closed")
+        elif not fixed and end > slot.end:
             return Est(False, why="closed")
         if start - arr > allowed:
             return Est(False, why="wait")
